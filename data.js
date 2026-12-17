@@ -16,7 +16,11 @@ window.PG = {
       city: ["Bogor", "Depok", "Tangerang", "Tangsel", "Pati", "Banjarnegara", "Surabaya", "Pasuruan", "Sidoarjo"] },
     { id: "kls-0803", d: "2026-08-03", t: "Jun–Aug", p: [63], h: null, k: "bergilir",
       why: "Repeated outages, often without notice", src: "ombudsman.go.id",
-      url: "https://ombudsman.go.id/news/download/pwkmedia--ombudsman-kalsel-panggil-manajemen-pln-terkait-pemadaman-listrik" }
+      url: "https://ombudsman.go.id/news/download/pwkmedia--ombudsman-kalsel-panggil-manajemen-pln-terkait-pemadaman-listrik" },
+    { id: "ktm-1207", d: "2026-12-07", t: "Jun–Dec", p: [64, 65], h: 4, k: "bergilir",
+      why: "Private plants failed, others under repair. PLN target: stop by 24 Dec", src: "detik.com",
+      url: "https://www.detik.com/kalimantan/bisnis/d-8752292/pln-soal-penyebab-mati-listrik-bergilir-di-kaltimra-target-desember-pulih",
+      city: ["Balikpapan", "Samarinda"] }
   ],
   // Household tariffs Rp/kWh, Q4 2026 (unchanged all 2026)
   tarif: [

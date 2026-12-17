@@ -70,6 +70,7 @@ h1{margin:0 0 12px;font-size:clamp(32px,6vw,56px);color:var(--w);-webkit-text-st
       <div class="card kpi"><b class="big" id="k2"></b>provinces hit / 38</div>
       <div class="card kpi"><b class="big">3–5</b>hours · Java rolling, Jun</div>
     </div>
+    <p style="margin:14px 0 0;font-weight:800"><a href="a/pln-blackout-compensation.html">Rp? What PLN owes you for a blackout →</a></p>
     <div class="card" style="margin-top:14px" id="evs"></div>
   </section>
 
@@ -111,7 +112,7 @@ h1{margin:0 0 12px;font-size:clamp(32px,6vw,56px);color:var(--w);-webkit-text-st
 {
 const D=window.PG,$=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const NM={11:"Aceh",12:"Sumut",13:"Sumbar",14:"Riau",15:"Jambi",16:"Sumsel",18:"Lampung",32:"Jabar",33:"Jateng",35:"Jatim",36:"Banten",63:"Kalsel"};
+const NM={11:"Aceh",12:"Sumut",13:"Sumbar",14:"Riau",15:"Jambi",16:"Sumsel",18:"Lampung",32:"Jabar",33:"Jateng",35:"Jatim",36:"Banten",63:"Kalsel",64:"Kaltim",65:"Kaltara",17:"Bengkulu"};
 const ST=[["s1","⚡","Outages"],["s2","Rp","Tariff"],["s3","▮","Coal"],["s4","↗","Demand"],["s5","≡","Sources"]];
 $('rail').innerHTML=ST.map(([id,ic,t])=>`<a class="st" href="#${id}" data-id="${id}"><i>${ic}</i>${t}</a>`).join('')+'<svg class="bolt" id="bolt" viewBox="0 0 24 24"><path fill="#ffd400" stroke="#e8112d" stroke-width="1.5" d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>';
 function go(){const id=(location.hash||'#s1').slice(1);const ok=ST.some(s=>s[0]===id)?id:'s1';document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p.id===ok));let x=0;document.querySelectorAll('.st').forEach(a=>{const on=a.dataset.id===ok;a.setAttribute('aria-current',on);if(on)x=a.offsetLeft+a.offsetWidth/2-15});$('bolt').style.left=x+'px';setTimeout(()=>window.scrollTo(0,0),0)}
@@ -137,5 +138,6 @@ $('asof').textContent=D.asof;
 go();addEventListener('resize',go);
 }
 </script>
+<script>(function(){try{var S='powergoid',q=location.search;if(/[?&]nt=1/.test(q))localStorage.setItem('vc-nt','1');if(localStorage.getItem('vc-nt'))return;var d=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Taipei'}),k='vc-'+S+'-'+d;if(localStorage.getItem(k))return;localStorage.setItem(k,'1');fetch('https://script.google.com/macros/s/AKfycbwaaGDeiywcLvpfQLHhl3dVi9zabM7cCq-796dW2G9WqoSPL6oQMo26179zSe8xPeps/exec',{method:'POST',mode:'no-cors',keepalive:true,body:JSON.stringify({s:S})});}catch(e){}})();</script>
 </body>
 </html>
