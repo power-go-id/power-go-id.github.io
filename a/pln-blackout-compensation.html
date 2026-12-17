@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Much Does PLN Owe You for a Blackout? It Stops Growing After 41 Hours</title>
+<meta name="description" content="PLN blackout compensation calculator (kompensasi mati lampu). Pick your VA and hours without power. After 41 hours in one month, the amount stops growing.">
+<link rel="canonical" href="https://power-go-id.github.io/a/pln-blackout-compensation.html">
+<meta property="og:type" content="article"><meta property="og:title" content="How much does PLN owe you for a blackout?"><meta property="og:description" content="After 41 hours in one month, it stops growing. Calculator + chart."><meta property="og:image" content="https://power-go-id.github.io/yt-banner.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"How much does PLN owe you for a blackout? It stops growing after 41 hours","datePublished":"2026-12-18","dateModified":"2026-12-18","inLanguage":"en","author":{"@type":"Organization","name":"Power Go Indonesia","url":"https://power-go-id.github.io/"},"publisher":{"@type":"Organization","name":"Power Go Indonesia"},"image":"https://power-go-id.github.io/yt-banner.png","mainEntityOfPage":"https://power-go-id.github.io/a/pln-blackout-compensation.html"}
+</script>
+<style>
+:root{color-scheme:light;--y:#ffd400;--k:#111;--r:#d50f28;--w:#fff;--p:#6b2fd6;--g:#157a41}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--y);color:var(--k);font:16px/1.4 Inter,system-ui,sans-serif;overflow-x:clip}
+.big{font-family:"Archivo Black",Impact,sans-serif;line-height:1}
+a{color:var(--k)}button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--p);outline-offset:2px}
+.top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center;padding:8px max(12px,3vw);background:var(--k)}
+.home{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:22px;background:var(--y);font-weight:800;text-decoration:none}
+.rail{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));max-width:720px;width:100%;margin-left:auto}
+.rail::before{content:"";position:absolute;left:10%;right:10%;top:20px;height:5px;background:#444}
+.st{position:relative;display:grid;justify-items:center;gap:2px;color:var(--w);font-size:13px;font-weight:800;text-decoration:none}
+.st i{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#2b2b2b;border:3px solid #666;font:400 17px "Archivo Black",sans-serif}
+.st[aria-current=true]{color:var(--y)}.st[aria-current=true] i{background:var(--y);color:var(--k);border-color:var(--w);box-shadow:0 0 0 3px var(--r)}
+main{max-width:1240px;margin:auto;padding:12px max(12px,3vw) 10px}
+h1{margin:0;font-size:clamp(25px,3.7vw,46px);text-wrap:balance}
+.lead{margin:6px 0 12px;font-weight:700;font-size:clamp(15px,1.5vw,18px)}
+.lead mark{background:var(--r);color:var(--w);padding:1px 7px;border-radius:6px}
+.pane{display:none}.pane.on{display:block}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:16px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--w);border:4px solid var(--k);border-radius:18px;padding:14px;box-shadow:6px 6px 0 var(--k)}
+.card h2{margin:0 0 8px;font-size:20px}
+.chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.chip{min-height:44px;border:3px solid var(--k);border-radius:12px;background:var(--w);font-weight:800;padding:0 2px}
+.chip[aria-pressed=true]{background:var(--k);color:var(--y)}
+.hrs{display:flex;align-items:center;gap:10px;margin:10px 0 4px;font-weight:800}
+.hrs input[type=range]{flex:1;height:44px;accent-color:var(--r)}
+.hrs input[type=number]{width:82px;font:800 20px Inter;padding:7px;border:3px solid var(--k);border-radius:10px}
+.out b{display:block;font-size:clamp(38px,5vw,64px);color:var(--r)}
+.kv{display:flex;gap:8px;margin-top:8px}.kv span{flex:1;background:#f3f3f3;border-radius:10px;padding:7px 9px;font-size:13px;font-weight:700}.kv strong{display:block;font-size:18px}
+.tiny{font-size:13px;color:#333;margin:8px 0 0}
+svg{display:block;width:100%;height:auto}
+svg text{font:800 17px Inter,sans-serif}
+.num{font-size:clamp(30px,4vw,54px)}
+.eq{display:flex;gap:6px;align-items:flex-end;height:120px;margin:10px 0}.eq i{flex:1;border:3px solid var(--k);border-radius:8px 8px 0 0;display:grid;place-items:center;font-style:normal;font-weight:800;color:var(--w)}
+.x{display:flex;gap:12px;align-items:center;font-weight:700}.x em{font:400 30px "Archivo Black";font-style:normal;flex:none;width:52px;height:52px;display:grid;place-items:center;border-radius:50%;background:var(--k);color:var(--y)}
+.src a{display:flex;justify-content:space-between;gap:12px;min-height:44px;align-items:center;border-top:2px solid #e5e5e5;text-decoration:none;font-weight:700}
+.src a b{text-align:right;flex:none;max-width:38%}
+footer{max-width:1240px;margin:auto;padding:8px max(12px,3vw) 14px;font-size:13px;display:flex;flex-wrap:wrap;gap:4px 14px}
+@media(min-width:821px){.three .card{min-height:230px;padding:22px}.three .tiny{font-size:18px}.three h2{font-size:22px}.three .num{font-size:72px}.x{font-size:24px}.x em{width:84px;height:84px;font-size:44px}.eq{height:190px}.pane>.lead{font-size:22px}}
+@media(max-width:820px){svg text{font-size:20px}.two,.three{grid-template-columns:minmax(0,1fr);gap:12px}.card{padding:11px}.three .card{padding:10px 12px}.eq{height:70px;margin:6px 0}.st{font-size:12px}.home{padding:0 12px;font-size:0}.home::before{content:"←";font-size:20px}.lead{margin:5px 0 9px}.top{gap:6px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="top"><a class="home" href="../index.html" aria-label="Home">← Home</a>
+<nav class="rail" aria-label="Sections">
+<a class="st" href="#p1"><i>Rp</i>Pay</a><a class="st" href="#p2"><i>÷2</i>Months</a><a class="st" href="#p3"><i>24</i>Now</a><a class="st" href="#p4"><i>✕</i>Not paid</a><a class="st" href="#p5"><i>≡</i>Sources</a></nav></div>
+<main>
+<h1 class="big">How much does PLN owe you for a blackout?</h1>
+<p class="lead">1 free hour a month, then it climbs. <mark>After 41 hours, it stops growing.</mark></p>
+
+<section class="pane on" data-p="p1"><div class="two">
+ <div class="card">
+  <div class="chips" id="va" role="group" aria-label="Connected power, VA"></div>
+  <div class="hrs"><input type="range" id="hr" min="0" max="100" value="45" aria-label="Hours without power this month"><input type="number" id="hn" min="0" max="744" step="0.5" value="45" aria-label="Hours without power this month">h</div>
+  <div class="out" aria-live="polite"><b class="big" id="rp">Rp375,622</b></div>
+  <div class="kv"><span><strong id="pc">500%</strong>of minimum bill</span><span><strong id="ph">Rp8,347</strong>per dark hour</span></div>
+  <p class="tiny">★ subsidized · Estimate only. PLN decides the final amount.</p>
+ </div>
+ <div class="card"><svg id="ch" viewBox="0 0 640 336" role="img" aria-label="Step chart: compensation rises with hours without power in a month, jumps after 41 hours, then stays flat"></svg></div>
+</div></section>
+
+<section class="pane" data-p="p2"><div class="two">
+ <div class="card"><h2 class="big">52 h in 1 month</h2><div class="eq"><i style="height:83%;background:var(--r)">52 h</i></div><b class="big num">Rp375,622</b></div>
+ <div class="card"><h2 class="big">26 h + 26 h in 2 months</h2><div class="eq"><i style="height:50%;background:var(--p)">26 h</i><i style="height:50%;background:var(--p)">26 h</i></div><b class="big num">Rp450,746</b></div>
+</div><p class="lead" style="margin-top:14px">Same 52 dark hours. <mark>+Rp75,124</mark> when they fall in two months, because the count restarts each month. (Example: 1,300 VA, every hour eligible.)</p></section>
+
+<section class="pane" data-p="p3"><div class="three">
+ <div class="card"><h2>Balikpapan, East Kalimantan</h2><b class="big num">2–3×</b><p class="tiny">rolling blackouts a week, about 3–4 h each</p></div>
+ <div class="card"><h2>Our estimate</h2><b class="big num">26–52 h</b><p class="tiny">a month. That sits on both sides of the 41-hour line.</p></div>
+ <div class="card"><h2>PLN's promise</h2><b class="big num">24 Dec</b><p class="tiny">rolling blackouts to stop by this date, at the latest</p></div>
+</div><p class="lead" style="margin-top:14px">About <mark>1 million</mark> affected customers are being checked. PLN says it will pay by the rules; amounts are not published yet (17 Dec 2026).</p></section>
+
+<section class="pane" data-p="p4"><div class="three">
+ <div class="card x"><em>🔧</em>Maintenance work. PLN must give 24 h notice.</div>
+ <div class="card x"><em>🌊</em>Disasters and other force majeure.</div>
+ <div class="card x"><em>?</em>A fault that is not PLN's negligence.</div>
+</div><p class="lead" style="margin-top:14px">In East Kalimantan, privately owned plants failed. <mark>Who is at fault matters.</mark> The energy minister can also set a limit other than 1 hour for some areas.</p></section>
+
+<section class="pane" data-p="p5"><div class="card src">
+ <a href="https://www.hukumonline.com/klinik/a/kompensasi-yang-didapat-konsumen-jika-mengalami-gangguan-listrik-lt5b71c0953c98d/" target="_blank" rel="noopener"><span>Rule: Permen ESDM 2/2025, steps and exceptions</span><b>Hukumonline ↗</b></a>
+ <a href="https://mughu.id/blog/kompensasi-pln-mati-lampu-cara-cek" target="_blank" rel="noopener"><span>Minimum bill = 40 h × kVA × tariff</span><b>Mughu ↗</b></a>
+ <a href="https://mediakaltim.com/listrik-kaltim-berbulan-bulan-padam-berapa-kompensasi-yang-wajib-diberikan-pln/" target="_blank" rel="noopener"><span>About 1 million customers being checked · 14 Dec</span><b>Media Kaltim ↗</b></a>
+ <a href="https://katakaltim.com/pln-janjikan-kompensasi-pemadaman-listrik-di-kaltim-otomatis-potong-tagihan-dan-tambah" target="_blank" rel="noopener"><span>PLN: compensation will follow the rules · 9 Dec</span><b>Kata Kaltim ↗</b></a>
+ <a href="https://borneoflash.com/2026/12/04/dprd-balikpapan-tagih-kepastian-pemulihan-pasokan-listrik-kepada-pln" target="_blank" rel="noopener"><span>Blackouts to stop by 24 Dec</span><b>Borneo Flash ↗</b></a>
+ <a href="https://www.mediakompeten.co.id/pln-jadwal-pemadaman-balikpapan" target="_blank" rel="noopener"><span>2–3 times a week, 3–4 hours</span><b>Media Kompeten ↗</b></a>
+</div><p class="tiny">Checked 17 Dec 2026. The 41-hour line, per-hour and two-month figures are our own arithmetic from these rules.</p></section>
+</main>
+<footer><span>Kompensasi mati lampu PLN</span><a href="../track.html#s1">All 2026 outages</a><a href="../privacy.html">Privacy</a><span>Not an official PLN site</span></footer>
+<script>
+{
+const $=i=>document.getElementById(i),V=[[450,415,1],[900,605,1],[900,1352],[1300,1444.7],[2200,1444.7],[3500,1699.53],[5500,1699.53],[6600,1699.53]],T=[[2,50],[4,75],[8,100],[16,200],[40,300],[Infinity,500]];
+let vi=3;const f=n=>'Rp'+Math.round(n).toLocaleString('en-US'),pct=h=>h<=1?0:T.find(t=>h-1<=t[0])[1],mb=()=>40*V[vi][0]/1000*V[vi][1];
+$('va').innerHTML=V.map((v,i)=>`<button type="button" class="chip" data-i="${i}" aria-pressed="${i===vi}">${v[0].toLocaleString('en-US')}${v[2]?' ★':''}</button>`).join('');
+$('va').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;vi=+b.dataset.i;document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));calc()};
+const X=h=>66+h*5.5,Y=p=>270-p*.44;
+function calc(){const h=Math.max(0,+$('hn').value||0),p=pct(h),a=mb()*p/100;$('rp').textContent=f(a);$('pc').textContent=p+'%';$('ph').textContent=h?f(a/h):'Rp0';
+ const c=Math.min(h,100);let d=`M${X(0)} ${Y(0)}H${X(1)}`;[[3,50],[5,75],[9,100],[17,200],[41,300],[100,500]].forEach(([e,q])=>d+=`V${Y(q)}H${X(e)}`);
+ $('ch').innerHTML=`<path d="${d}V270Z" fill="#ffd400"/><rect x="${X(26)}" y="30" width="${X(52)-X(26)}" height="240" fill="#6b2fd6" opacity=".1"/><text x="${X(53)}" y="230" fill="#4b1ca6">◀ Balikpapan</text><text x="${X(53)}" y="254" fill="#4b1ca6">26–52 h (our estimate)</text><path d="${d}" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
+ <path d="M${X(41)} 14V270" stroke="#d50f28" stroke-width="4" stroke-dasharray="9 6"/><text x="${X(41)-8}" y="26" text-anchor="end" fill="#d50f28" style="font-size:24px">41 h</text><text x="${X(71)}" y="${Y(500)-10}" text-anchor="middle" style="font-size:21px">+1 h = +Rp0 →</text>
+ ${[0,20,41,60,80,100].map(t=>`<text x="${X(t)}" y="292" text-anchor="middle">${t}</text>`).join('')}<text x="${X(50)}" y="316" text-anchor="middle">hours without power in one month</text>
+ ${[100,300,500].map(q=>`<text x="60" y="${Y(q)+6}" text-anchor="end">${q}%</text>`).join('')}<circle cx="${X(c)}" cy="${Y(p)}" r="11" fill="#d50f28" stroke="#fff" stroke-width="4"/>`}
+$('hr').oninput=()=>{$('hn').value=$('hr').value;calc()};$('hn').oninput=()=>{$('hr').value=Math.min(100,$('hn').value);calc()};calc();
+function go(){const id=/^#p[1-5]$/.test(location.hash)?location.hash.slice(1):'p1';document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p.dataset.p===id));document.querySelectorAll('.st').forEach(a=>a.setAttribute('aria-current',a.hash==='#'+id))}
+addEventListener('hashchange',go);go();
+}
+</script>
+<script>(function(){try{var S='powergoid',q=location.search;if(/[?&]nt=1/.test(q))localStorage.setItem('vc-nt','1');if(localStorage.getItem('vc-nt'))return;var d=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Taipei'}),k='vc-'+S+'-'+d;if(localStorage.getItem(k))return;localStorage.setItem(k,'1');fetch('https://script.google.com/macros/s/AKfycbwaaGDeiywcLvpfQLHhl3dVi9zabM7cCq-796dW2G9WqoSPL6oQMo26179zSe8xPeps/exec',{method:'POST',mode:'no-cors',keepalive:true,body:JSON.stringify({s:S})});}catch(e){}})();</script>
+</body>
+</html>
