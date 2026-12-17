@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Power Go Indonesia data</title>
+<meta name="claude:search" content="Indonesia electricity tracker: 2026 outages by province, PLN household tariffs, coal share, data center demand and sources. Five stations switched in place, yellow-and-black comic style with big numbers and icons.">
+<meta name="description" content="Indonesia electricity tracker: outages, tariffs, coal, demand."><link rel="canonical" href="https://power-go-id.github.io/track.html"><meta property="og:title" content="Power Go Indonesia"><meta property="og:description" content="Indonesia electricity tracker: outages, tariffs, coal, demand.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--y:#ffd400;--k:#111;--r:#e8112d;--w:#fff;--p:#6b2fd6;--g:#1f9d55}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--y);color:var(--k);font:16px/1.45 Inter,system-ui,sans-serif;overflow-x:clip}
+.big{font-family:"Archivo Black",Impact,sans-serif;line-height:1}
+svg.i{width:1.1em;height:1.1em;vertical-align:-.18em;fill:currentColor}
+a{color:var(--k)}
+:focus-visible{outline:3px solid var(--p);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px;padding:10px max(16px,3vw);background:var(--k);color:var(--w)}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr)}}
+.goal{display:flex;gap:12px;align-items:center}
+.home{display:flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:22px;background:var(--y);color:var(--k);font-weight:800;text-decoration:none;flex:none}
+.goal p{margin:0;font-size:14px;color:var(--y);font-weight:800}
+.goal p b{display:block;font-size:20px;color:var(--w)}
+.rail{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.rail::before{content:"";position:absolute;left:4%;right:4%;top:22px;height:6px;border-radius:3px;background:#333}
+.st{position:relative;display:grid;justify-items:center;gap:4px;text-decoration:none;color:var(--w);font-size:13px;font-weight:800;text-align:center}
+.st i{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#2b2b2b;border:3px solid #555;font-style:normal;font-family:"Archivo Black";font-size:18px}
+.st[aria-current=true] i{background:var(--y);color:var(--k);border-color:var(--w);box-shadow:0 0 0 4px var(--r)}
+.st[aria-current=true]{color:var(--y)}
+.bolt{position:absolute;top:2px;width:30px;height:30px;transition:left .35s;pointer-events:none}
+</style>
+<div class="top">
+  <div class="goal"><a class="home" href="index.html">← Home</a><p>Goal<b>⚡ No blackouts · ⏱ Know when</b></p></div>
+  <nav class="rail" id="rail"></nav>
+</div>
+
+<style>
+main{max-width:1240px;margin:auto;padding:16px max(16px,3vw) 24px}
+.pane{display:none;scroll-margin-top:400px}.pane.on{display:block}
+h1{margin:0 0 12px;font-size:clamp(32px,6vw,56px);color:var(--w);-webkit-text-stroke:2px var(--k);paint-order:stroke fill;text-shadow:5px 5px 0 var(--p)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--w);border:4px solid var(--k);border-radius:18px;padding:14px;box-shadow:6px 6px 0 var(--k)}
+.card h2{margin:0 0 10px;font-size:20px}
+.kpi b{display:block;font-size:clamp(36px,6vw,64px)}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 5.2em;gap:8px;align-items:center;margin:6px 0;font-weight:800}
+.bar>b:last-child{text-align:right}.bar span{height:26px;border:3px solid var(--k);border-radius:8px;background:var(--w);overflow:hidden}
+.bar span i{display:block;height:100%;background:var(--r)}
+.ev{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:10px;padding:10px 0;border-top:3px dashed #ccc}
+.ev b{font-size:22px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0}
+.tags em{font-style:normal;font-weight:800;font-size:13px;padding:2px 8px;border-radius:10px;background:var(--k);color:var(--y)}
+.q{display:flex;gap:8px}.q div{flex:1;text-align:center;padding:10px 0;border:3px solid var(--k);border-radius:12px;background:var(--g);color:var(--w);font-weight:800}
+.ring{--v:68;width:150px;aspect-ratio:1;border-radius:50%;background:conic-gradient(var(--k) calc(var(--v)*1%),#ddd 0);display:grid;place-items:center;border:4px solid var(--k);margin:auto}
+.ring b{display:grid;place-items:center;width:62%;aspect-ratio:1;border-radius:50%;background:var(--w);font-size:30px}
+.tiny{font-size:13px;color:#444}
+.src a{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-top:2px solid #eee;text-decoration:none}
+.src a:hover b{text-decoration:underline}
+</style>
+<main>
+  <section class="pane" id="s1">
+    <h1 class="big">⚡ OUTAGES 2026</h1>
+    <div class="grid">
+      <div class="card kpi"><b class="big" id="k1"></b>major outages logged</div>
+      <div class="card kpi"><b class="big" id="k2"></b>provinces hit / 38</div>
+      <div class="card kpi"><b class="big">3–5</b>hours · Java rolling, Jun</div>
+    </div>
+    <div class="card" style="margin-top:14px" id="evs"></div>
+  </section>
+
+  <section class="pane" id="s2">
+    <h1 class="big">Rp / kWh</h1>
+    <div class="grid">
+      <div class="card"><h2>Households · Q4 2026</h2><div id="tb"></div><p class="tiny">★ subsidized · <a id="ts" target="_blank" rel="noopener"></a></p></div>
+      <div class="card"><h2>2026: unchanged</h2><div class="q" id="qq"></div><p class="tiny" style="margin-top:12px">Bill went up? Check kWh, not the rate → <a href="index.html">calculator</a></p></div>
+    </div>
+  </section>
+
+  <section class="pane" id="s3">
+    <h1 class="big">Coal</h1>
+    <div class="grid">
+      <div class="card" style="text-align:center"><div class="ring" style="--v:68"><b class="big">68%</b></div><p><b>of electricity from coal</b></p></div>
+      <div class="card"><h2>Coal power cost · Rp/kWh</h2><div id="cc"></div><p class="tiny">+46% (2024→2025)</p></div>
+      <div class="card" style="text-align:center"><div class="ring" style="--v:14.4;background:conic-gradient(var(--g) 14.4%,#ddd 0)"><b class="big">14.4%</b></div><p><b>renewables in energy mix · Oct 2025</b></p></div>
+    </div>
+  </section>
+
+  <section class="pane" id="s4">
+    <h1 class="big">Demand</h1>
+    <div class="grid">
+      <div class="card kpi"><b class="big">96.2 M</b>PLN customers · 2025</div>
+      <div class="card kpi"><b class="big">317.69</b>TWh sold · 2025</div>
+      <div class="card"><h2>Data centers · GW</h2><div id="dc"></div></div>
+    </div>
+  </section>
+
+  <section class="pane" id="s5">
+    <h1 class="big">Sources</h1>
+    <div class="card src" id="sr"></div>
+    <p class="tiny">Data as of <span id="asof"></span>. Map: 34 older regions (6 Papua provinces merged). Not an official PLN site.</p>
+  </section>
+</main>
+
+<script src="data.js"></script>
+<script>
+{
+const D=window.PG,$=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const NM={11:"Aceh",12:"Sumut",13:"Sumbar",14:"Riau",15:"Jambi",16:"Sumsel",18:"Lampung",32:"Jabar",33:"Jateng",35:"Jatim",36:"Banten",63:"Kalsel"};
+const ST=[["s1","⚡","Outages"],["s2","Rp","Tariff"],["s3","▮","Coal"],["s4","↗","Demand"],["s5","≡","Sources"]];
+$('rail').innerHTML=ST.map(([id,ic,t])=>`<a class="st" href="#${id}" data-id="${id}"><i>${ic}</i>${t}</a>`).join('')+'<svg class="bolt" id="bolt" viewBox="0 0 24 24"><path fill="#ffd400" stroke="#e8112d" stroke-width="1.5" d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>';
+function go(){const id=(location.hash||'#s1').slice(1);const ok=ST.some(s=>s[0]===id)?id:'s1';document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p.id===ok));let x=0;document.querySelectorAll('.st').forEach(a=>{const on=a.dataset.id===ok;a.setAttribute('aria-current',on);if(on)x=a.offsetLeft+a.offsetWidth/2-15});$('bolt').style.left=x+'px';setTimeout(()=>window.scrollTo(0,0),0)}
+addEventListener('hashchange',go);
+// s1
+const prov=new Set();D.inc.forEach(e=>e.p.forEach(p=>prov.add(p)));
+$('k1').textContent=D.inc.length;$('k2').textContent=prov.size;
+$('evs').innerHTML=D.inc.slice().reverse().map(e=>`<div class="ev"><b class="big">${esc(e.t)}</b><div><div class="tags">${e.p.map(p=>`<em>${esc(NM[p]||p)}</em>`).join('')}</div>${e.city?`<div class="tiny">${e.city.map(esc).join(' · ')}</div>`:''}<div>${esc(e.why)}${e.h?` · ≤${esc(e.h)} h`:''}</div><a class="tiny" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.src)} ↗</a></div></div>`).join('');
+// s2
+const mx=Math.max(...D.tarif.map(t=>t.r));
+$('tb').innerHTML=D.tarif.map(t=>`<div class="bar"><b>${esc(t.va)} VA${/subsid/.test(t.g)?' ★':''}</b><span><i style="width:${t.r/mx*100}%;background:${/subsid/.test(t.g)?'var(--g)':'var(--r)'}"></i></span><b>${t.r.toLocaleString('en-US',{minimumFractionDigits:t.r%1?2:0})}</b></div>`).join('');
+$('ts').href=D.tarifSrc.url;$('ts').textContent=D.tarifSrc.src+' ↗';
+$('qq').innerHTML=D.q2026.map(q=>`<div>${q}<br>=</div>`).join('');
+// s3
+const cm=Math.max(...D.coalCost.map(c=>c.r));
+$('cc').innerHTML=D.coalCost.map(c=>`<div class="bar"><b>${esc(c.y)}</b><span><i style="width:${c.r/cm*100}%;background:var(--k)"></i></span><b>${c.r.toLocaleString('en-US')}</b></div>`).join('');
+// s4
+const dm=Math.max(...D.dc.map(c=>c.gw));
+$('dc').innerHTML=D.dc.map(c=>`<div class="bar"><b>${c.y}</b><span><i style="width:${c.gw/dm*100}%;background:var(--p)"></i></span><b>${c.gw.toLocaleString('en-US')}</b></div>`).join('');
+// s5
+$('sr').innerHTML=D.src.map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener"><span>${esc(s.k)}</span><b>${esc(s.s)} ↗</b></a>`).join('');
+$('asof').textContent=D.asof;
+go();addEventListener('resize',go);
+}
+</script>
+</body>
+</html>
