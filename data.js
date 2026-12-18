@@ -1,6 +1,6 @@
 // Power Go Indonesia — shared data (homepage + track). Every number has a source.
 window.PG = {
-  asof: "2026-12-17",
+  asof: "2026-12-18",
   big: { cust: "96,2", custU: "jt", sales: "317,69", coal: 68, ren: 14.4 },
   // Outage incidents recorded from public reports (2026). p = province codes (BPS).
   inc: [
@@ -20,7 +20,23 @@ window.PG = {
     { id: "ktm-1207", d: "2026-12-07", t: "Jun–Dec", p: [64, 65], h: 4, k: "bergilir",
       why: "Private plants failed, others under repair. PLN target: stop by 24 Dec", src: "detik.com",
       url: "https://www.detik.com/kalimantan/bisnis/d-8752292/pln-soal-penyebab-mati-listrik-bergilir-di-kaltimra-target-desember-pulih",
-      city: ["Balikpapan", "Samarinda"] }
+      city: ["Balikpapan", "Samarinda"] },
+    { id: "kls-1216", d: "2026-12-16", t: "Jun–Dec", p: [63], h: null, k: "bergilir",
+      why: "Kalimantan grid deficit, plants under repair. PLN new target: stop 18 Dec (Aug target missed)", src: "radarbanjarmasin.jawapos.com",
+      url: "https://radarbanjarmasin.jawapos.com/banua/2612160044/target-agustus-meleset-pln-janji-akhiri-pemadaman-bergilir-di-banjarbaru-18-desember",
+      city: ["Banjarbaru"] },
+    { id: "ktm-1217", d: "2026-12-17", t: "17 Dec", p: [64], h: 4, k: "bergilir",
+      why: "89.3 MW deficit. PLN: easing from 18 Dec, rotation ends by 23 Dec", src: "prokal.co · mediaetam.com",
+      url: "https://www.prokal.co/samarinda/2612140019/defisit-listrik-893-mw-pln-targetkan-pemadaman-bergilir-berakhir-23-desember",
+      city: ["Samarinda"] },
+    { id: "kri-1217", d: "2026-12-17", t: "17 Dec", p: [21], h: null, k: "gangguan",
+      why: "20 kV feeder earth fault, Batu Besar substation", src: "batampos.co.id",
+      url: "https://metropolis.batampos.co.id/malam-ini-gangguan-penyulang-20-kv-listrik-di-sebagian-batam-center-padam/",
+      city: ["Batam Center"] },
+    { id: "nat-1217", d: "2026-12-17", t: "Dec", p: [21], h: null, k: "ulang",
+      why: "Repeated outages; residents protest at PLN office", src: "ulasan.co",
+      url: "https://ulasan.co/kesal-listrik-sering-padam-warga-datangi-kantor-pln-natuna/",
+      city: ["Natuna"] }
   ],
   // Household tariffs Rp/kWh, Q4 2026 (unchanged all 2026)
   tarif: [
