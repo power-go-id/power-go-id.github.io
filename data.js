@@ -1,6 +1,6 @@
 // Power Go Indonesia — shared data (homepage + track). Every number has a source.
 window.PG = {
-  asof: "2026-12-18",
+  asof: "2026-12-19",
   big: { cust: "96,2", custU: "jt", sales: "317,69", coal: 68, ren: 14.4 },
   // Outage incidents recorded from public reports (2026). p = province codes (BPS).
   inc: [
@@ -36,6 +36,18 @@ window.PG = {
     { id: "nat-1217", d: "2026-12-17", t: "Dec", p: [21], h: null, k: "ulang",
       why: "Repeated outages; residents protest at PLN office", src: "ulasan.co",
       url: "https://ulasan.co/kesal-listrik-sering-padam-warga-datangi-kantor-pln-natuna/",
+      city: ["Natuna"] },
+    { id: "yog-1217", d: "2026-12-17", t: "17 Dec", p: [34], h: null, k: "gangguan",
+      why: "Network fault from 06:50 WIB, Pakuncen (Wirobrajan)", src: "murianews.com",
+      url: "https://berita.murianews.com/zulkifli-fahmi/482613/jadwal-mati-lampu-hari-ini-di-diy-cek-sebaran-wilayah-terdampak",
+      city: ["Yogyakarta"] },
+    { id: "blp-1218", d: "2026-12-18", t: "18 Dec", p: [64], h: 4, k: "bergilir",
+      why: "Still rotating 13:00–17:00 WITA. PLN: rotation ends by 23 Dec", src: "Tribun Kaltim (msn.com)",
+      url: "https://www.msn.com/id-id/berita/nasional/kumpulkan-100-omo-riders-light-up-indonesia-2026-ditutup-di-surabaya/ar-AA2jM7BR",
+      city: ["Balikpapan"] },
+    { id: "nat-1218", d: "2026-12-18", t: "18 Dec", p: [21], h: 3, k: "bergilir",
+      why: "Generator maintenance: 5 time slots, 08:30–23:00 WIB", src: "sinarperbatasan.com",
+      url: "https://www.sinarperbatasan.com/pln-natuna-jadwalkan-pemadaman-bergilir-18-desember-ini-daftar-wilayah-dan-waktunya/",
       city: ["Natuna"] }
   ],
   // Household tariffs Rp/kWh, Q4 2026 (unchanged all 2026)

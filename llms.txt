@@ -7,3 +7,4 @@
 - [Tracker: demand and data centers](https://power-go-id.github.io/track.html#s4)
 - [Sources](https://power-go-id.github.io/track.html#s5)
 - [PLN blackout compensation calculator: after 41 hours in a month it stops growing](https://power-go-id.github.io/a/pln-blackout-compensation.html)
+- [When will rolling blackouts end in Kalimantan? Every PLN end date since July 2026, 6 missed](https://power-go-id.github.io/a/kalimantan-rolling-blackouts-end-date.html)
