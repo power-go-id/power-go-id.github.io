@@ -1,0 +1,17 @@
+{
+  "seo_plan": {
+    "d": "2026-12-20",
+    "by": "待排：ChatGPT×Gemini×Grok 先上網查、辯論排序，Claude 查證後定案",
+    "rule": "每天 1–5 題，依序寫；每題先三方辯論，有自己的觀點才寫，沒有就跳過換下一題",
+    "items": [
+      {"n":1,"zh":"還沒有電的村子：9,000 個在哪幾省、2026 年 4,000 村進度","en":"Which Indonesian villages still have no electricity in 2026?","st":6,"type":"new"},
+      {"n":2,"zh":"輸電線 2025 只蓋 37%：哪些島的線卡住、跟停電關係","en":"Why Indonesia's new power lines are behind schedule","st":3,"type":"new"},
+      {"n":3,"zh":"電廠用煤 US$70/t 封頂 8 年、國內缺 24 Mt 的風險","en":"Indonesia's US$70 coal cap for power plants: who pays","st":1,"type":"new"},
+      {"n":4,"zh":"爪哇外停電次數約兩倍：各 PLN 區 SAIFI 排行","en":"Where in Indonesia does the power go out most? PLN regions ranked","st":4,"type":"new"},
+      {"n":5,"zh":"2026 電價全年不變：補貼與 PLN 成本差多少","en":"PLN tariff frozen all of 2026: what it costs","st":5,"type":"new"},
+      {"n":6,"zh":"PLN 停電賠償 41 小時線（已上線，升級：加卡里曼丹實際入帳）","en":"PLN blackout compensation","st":4,"type":"upgrade","old":"a/pln-blackout-compensation.html"}
+    ],
+    "later": ["Data center demand 1.44→3.56 GW and the Java grid","RUPTL 76% renewables: what is actually built"],
+    "note": "種子題目由 Claude 依六站資料先列，尚未三方排序；每日排程第一次跑時先請三家查證排序再寫"
+  }
+}
