@@ -48,7 +48,15 @@ window.PG = {
     { id: "nat-1218", d: "2026-12-18", t: "18 Dec", p: [21], h: 3, k: "bergilir",
       why: "Generator maintenance: 5 time slots, 08:30–23:00 WIB", src: "sinarperbatasan.com",
       url: "https://www.sinarperbatasan.com/pln-natuna-jadwalkan-pemadaman-bergilir-18-desember-ini-daftar-wilayah-dan-waktunya/",
-      city: ["Natuna"] }
+      city: ["Natuna"] },
+    { id: "tag-1218", d: "2026-12-18", t: "18–19 Dec", p: [35], h: 9.8, k: "gangguan",
+      why: "Tree fell on the line in heavy rain, pole broke; 6 villages, restored 01:46 WIB", src: "antaranews.com",
+      url: "https://jatim.antaranews.com/berita/1132574/pasokan-listrik-enam-desa-di-lereng-wilis-tulungagung-pulih-normal",
+      city: ["Tulungagung"] },
+    { id: "ber-1219", d: "2026-12-19", t: "Dec", p: [64], h: null, k: "bergilir",
+      why: "DPRD Berau: rotating outages still happen before Christmas", src: "beraupost.jawapos.com",
+      url: "https://beraupost.jawapos.com/utama/2612190003/masih-ada-pemadaman-bergilir-dprd-berau-desak-pln-tuntaskan-perbaikan-jaringan-jelang-nataru",
+      city: ["Berau"] }
   ],
   // Household tariffs Rp/kWh, Q4 2026 (unchanged all 2026)
   tarif: [
