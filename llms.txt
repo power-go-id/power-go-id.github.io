@@ -1,11 +1,12 @@
 # Power Go Indonesia
-> Indonesia power outage map by province, PLN household electricity bill calculator, and a tracker of outages, tariffs, coal share and demand. Every number links to its source. Not an official PLN site.
+> Indonesia power outage map by province, PLN household electricity bill calculator, and a six-station tracker: coal energy, generation, island grids, outages, bills, and villages without electricity. Every number links to its source. Not an official PLN site.
 - [Outage map + bill calculator](https://power-go-id.github.io/)
-- [Tracker: outages 2026](https://power-go-id.github.io/track.html#s1)
-- [Tracker: household tariffs Q4 2026](https://power-go-id.github.io/track.html#s2)
-- [Tracker: coal share and cost](https://power-go-id.github.io/track.html#s3)
-- [Tracker: demand and data centers](https://power-go-id.github.io/track.html#s4)
-- [Sources](https://power-go-id.github.io/track.html#s5)
+- [Tracker 1 Energy: coal mined 790 Mt, domestic quota 32%, US$70/t cap](https://power-go-id.github.io/track.html#s1-1)
+- [Tracker 2 Generation: 68% coal, RUPTL 2025–2034 adds 69.5 GW](https://power-go-id.github.io/track.html#s2-1)
+- [Tracker 3 Grid: island grids, 47,758 kms planned, 37% built in 2025](https://power-go-id.github.io/track.html#s3-1)
+- [Tracker 4 Outages: 2026 log, SAIFI/SAIDI, compensation rules](https://power-go-id.github.io/track.html#s4-1)
+- [Tracker 5 Bill & use: household tariffs 2026, 317.69 TWh, data centers](https://power-go-id.github.io/track.html#s5-1)
+- [Tracker 6 Unlit villages: 99.85% households, ~9,000 villages and hamlets without power](https://power-go-id.github.io/track.html#s6-1)
 - [PLN blackout compensation calculator: after 41 hours in a month it stops growing](https://power-go-id.github.io/a/pln-blackout-compensation.html)
 - [When will rolling blackouts end in Kalimantan? Every PLN end date since July 2026, 6 missed](https://power-go-id.github.io/a/kalimantan-rolling-blackouts-end-date.html)
 - [Are rolling blackouts in Kalimantan over? Region-by-region status and days since the last rotation vs the 14-day July calm](https://power-go-id.github.io/a/are-kalimantan-rolling-blackouts-over.html)
