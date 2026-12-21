@@ -1,6 +1,6 @@
 // Power Go Indonesia — shared data (homepage + track). Every number has a source.
 window.PG = {
-  asof: "2026-12-19",
+  asof: "2026-12-21",
   big: { cust: "96,2", custU: "jt", sales: "317,69", coal: 68, ren: 14.4 },
   // Outage incidents recorded from public reports (2026). p = province codes (BPS).
   inc: [
@@ -56,7 +56,15 @@ window.PG = {
     { id: "ber-1219", d: "2026-12-19", t: "Dec", p: [64], h: null, k: "bergilir",
       why: "DPRD Berau: rotating outages still happen before Christmas", src: "beraupost.jawapos.com",
       url: "https://beraupost.jawapos.com/utama/2612190003/masih-ada-pemadaman-bergilir-dprd-berau-desak-pln-tuntaskan-perbaikan-jaringan-jelang-nataru",
-      city: ["Berau"] }
+      city: ["Berau"] },
+    { id: "sij-1220", d: "2026-12-20", t: "18–20 Dec", p: [13], h: null, k: "gangguan",
+      why: "Floods and landslides: 5,349 customers, 30 substations off; a collapsed road slows repairs", src: "sumbarkita.id",
+      url: "https://sumbarkita.id/jalan-terban-dan-banjir-hambat-pemulihan-listrik-di-sijunjung-30-gardu-padam/",
+      city: ["Sijunjung"] },
+    { id: "kuk-1220", d: "2026-12-20", t: "Dec", p: [64], h: null, k: "bergilir",
+      why: "PLN Kukar: rotation to end 24 Dec; compensation still waits for PLN head office", src: "nomorsatukaltim.disway.id",
+      url: "https://nomorsatukaltim.disway.id/kukar/read/84123/pln-kukar-targetkan-pemadaman-bergilir-berakhir-24-desember-2026-kompensasi-pelanggan-tunggu-keputusan-pusat",
+      city: ["Kutai Kartanegara"] }
   ],
   // Household tariffs Rp/kWh, Q4 2026 (unchanged all 2026)
   tarif: [
