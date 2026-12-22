@@ -12,3 +12,8 @@
 - [Are rolling blackouts in Kalimantan over? Region-by-region status and days since the last rotation vs the 14-day July calm](https://power-go-id.github.io/a/are-kalimantan-rolling-blackouts-over.html)
 - [Which Indonesian villages still have no electricity in 2026? About 7,000 of 10,068 listed locations left; map by region and pace calculator to 2029](https://power-go-id.github.io/a/indonesia-villages-without-electricity-2026.html)
 - [Where in Indonesia does the power go out most? 23 PLN regions ranked by 2025 SAIDI/SAIFI; Aceh 212 h per customer, 43.5% of national outage hours](https://power-go-id.github.io/a/where-does-power-go-out-most-indonesia.html)
+
+- [Bin Chang](https://power-go-id.github.io/author.html): Bin Chang is the editor responsible for Power Go Indonesia: 10 years on factory floors in 5 countries. Who he is, how this site is put together, and how to report an error.
+
+## Related sites (same editor)
+- [台灣電夠嗎 Power Go](https://tw-power-go.github.io/): 台灣的電從哪來、夠不夠
