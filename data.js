@@ -1,6 +1,6 @@
 // Power Go Indonesia — shared data (homepage + track). Every number has a source.
 window.PG = {
-  asof: "2026-12-21",
+  asof: "2026-12-22",
   big: { cust: "96,2", custU: "jt", sales: "317,69", coal: 68, ren: 14.4 },
   // Outage incidents recorded from public reports (2026). p = province codes (BPS).
   inc: [
@@ -64,7 +64,15 @@ window.PG = {
     { id: "kuk-1220", d: "2026-12-20", t: "Dec", p: [64], h: null, k: "bergilir",
       why: "PLN Kukar: rotation to end 24 Dec; compensation still waits for PLN head office", src: "nomorsatukaltim.disway.id",
       url: "https://nomorsatukaltim.disway.id/kukar/read/84123/pln-kukar-targetkan-pemadaman-bergilir-berakhir-24-desember-2026-kompensasi-pelanggan-tunggu-keputusan-pusat",
-      city: ["Kutai Kartanegara"] }
+      city: ["Kutai Kartanegara"] },
+    { id: "bal-1222", d: "2026-12-22", t: "21–22 Dec", p: [51], h: null, k: "terencana",
+      why: "Planned grid maintenance by PLN UID Bali: Tabanan, Sanur, Gianyar, East Bali", src: "bali.jpnn.com",
+      url: "https://bali.jpnn.com/bali-terkini/46401/jadwal-pemadaman-listrik-di-bali-selasa-2212-tabanan-sanur-gianyar",
+      city: ["Tabanan", "Denpasar (Sanur)", "Gianyar"] },
+    { id: "amb-1222", d: "2026-12-22", t: "22 Dec", p: [81], h: null, k: "gangguan",
+      why: "Local network fault, 12 homes in Uritetu from 00:41 WIT; PLN UP3 Ambon repaired it", src: "porostimur.com",
+      url: "https://porostimur.com/pln-ambon-gerak-cepat-tangani-mati-listrik-12-rumah-di-uritetu/",
+      city: ["Ambon"] }
   ],
   // Household tariffs Rp/kWh, Q4 2026 (unchanged all 2026)
   tarif: [

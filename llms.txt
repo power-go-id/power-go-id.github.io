@@ -11,3 +11,4 @@
 - [When will rolling blackouts end in Kalimantan? Every PLN end date since July 2026, 6 missed](https://power-go-id.github.io/a/kalimantan-rolling-blackouts-end-date.html)
 - [Are rolling blackouts in Kalimantan over? Region-by-region status and days since the last rotation vs the 14-day July calm](https://power-go-id.github.io/a/are-kalimantan-rolling-blackouts-over.html)
 - [Which Indonesian villages still have no electricity in 2026? About 7,000 of 10,068 listed locations left; map by region and pace calculator to 2029](https://power-go-id.github.io/a/indonesia-villages-without-electricity-2026.html)
+- [Where in Indonesia does the power go out most? 23 PLN regions ranked by 2025 SAIDI/SAIFI; Aceh 212 h per customer, 43.5% of national outage hours](https://power-go-id.github.io/a/where-does-power-go-out-most-indonesia.html)
