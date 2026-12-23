@@ -26,10 +26,12 @@
    {
     "n": 3,
     "zh": "2026 電價全年不變：補貼與 PLN 成本差多少",
-    "en": "PLN tariff frozen all of 2026: what it costs",
-    "st": 5,
+    "en": "Who pays for Indonesia's 2026 electricity price freeze?",
+    "st": "done",
     "type": "new",
-    "note": "ChatGPT 建議併入：每 kWh 補貼多少（電費補貼帳單）"
+    "note": "寫成「2026 凍漲 Rp245.58 T，59% 是給非補貼戶的 compensation」＋每 kWh 類別平均試算",
+    "url": "https://power-go-id.github.io/a/who-pays-indonesia-electricity-tariff-freeze-2026.html",
+    "d": "2026-12-23"
    },
    {
     "n": 4,
@@ -87,18 +89,17 @@
    "method": "Borda；4 與 5 同分，5 等 2027 Q1 電價公布（約 12/31）後寫較有新聞點"
   },
   "today": {
-   "d": "2026-12-22",
+   "d": "2026-12-23",
    "written": [
-    2
+    3
    ],
    "skipped": [],
    "not_reached": [
-    3,
     4,
     5,
     6
    ],
-   "why": "一趟只完成 1 題（辯論＋文章＋影片＋上傳），其餘下一趟接著寫"
+   "why": "一趟完成 1 題（辯論 2 輪＋文章＋影片＋上傳）；剩 3 題，下一趟起照順序寫，剩不到 3 題時請三家補題"
   }
  },
  "articles": [
@@ -246,6 +247,60 @@
     "order": "ChatGPT,Gemini,Grok",
     "note": "三家第 1 輪都採用 Claude 提供的試算角度；Grok 回答部分被付費遮罩，只讀到分數與前兩點"
    }
+  },
+  {
+   "d": "2026-12-23",
+   "url": "https://power-go-id.github.io/a/who-pays-indonesia-electricity-tariff-freeze-2026.html",
+   "topic": "Who pays for the 2026 PLN tariff freeze (subsidy vs compensation)",
+   "shorts": [
+    "8RgBI-qx3ZI"
+   ],
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "asof": null,
+   "tag": "新",
+   "indexnow": "2026-12-23",
+   "debate": {
+    "d": "2026-12-23",
+    "ais": [
+     "ChatGPT",
+     "Gemini",
+     "Grok"
+    ],
+    "rounds": 2,
+    "idea": "2026 凍漲的錢 Rp245.58 T 中 59%（Rp144.75 T）是給 13 個非補貼級別的 compensation（PYC：工業 43.4%、非補貼家庭 27%、商業 22.3%），比給 24 個補貼級別的 subsidy 多；每 kWh 補貼戶拿得多（2027 計畫 Rp1,296 vs Rp625），但非補貼戶用電 3 倍，總額拿走約 60%",
+    "killed": [
+     "每戶平均 Rp2.36 M vs 2.91 M（被工業拉高、三家都說沒意義）",
+     "把 2027 每 kWh 數字當 2026 實際（改成清楚標 2027 計畫）",
+     "「隱形補貼給有錢人」措辭（預設浪費，改中性）",
+     "ChatGPT 稱 2023 應為 Rp142.63 T（ESDM 原話與 4 家報導都是 Rp123 T，保留 ESDM）",
+     "「個人補貼計算器」改成「類別平均試算，不是你的補貼」"
+    ],
+    "score": {
+     "原創": [
+      8.5,
+      8,
+      8
+     ],
+     "可查證": [
+      9,
+      6,
+      5
+     ],
+     "有人搜": [
+      7,
+      7,
+      null
+     ],
+     "能追蹤": [
+      9,
+      5,
+      null
+     ]
+    },
+    "note": "Grok 第 2 輪回答顯示不完整，只讀到前兩項"
+   }
   }
  ],
  "shorts": [
@@ -277,7 +332,7 @@
    "id": "TzIfD3ve-l4",
    "topic": "Does PLN pay more after 41 h",
    "style_note": "黃底",
-   "views_now": 1230
+   "views_now": 1225
   },
   {
    "d": "2026-12-19",
@@ -292,7 +347,7 @@
    "topic": "Are Kalimantan blackouts over",
    "style_note": "",
    "views_24h": 947,
-   "views_now": 952,
+   "views_now": 943,
    "views_48h": 952
   },
   {
@@ -320,8 +375,9 @@
      }
     ]
    },
-   "views_now": 50,
-   "views_24h": 50
+   "views_now": 52,
+   "views_24h": 50,
+   "views_48h": 52
   },
   {
    "d": "2026-12-22",
@@ -333,7 +389,7 @@
     "type": "B",
     "planned": "A"
    },
-   "views_24h": null,
+   "views_24h": 82,
    "views_7d": null,
    "check7": {
     "ok": [
@@ -357,6 +413,42 @@
     "SAIDI Indonesia",
     "Aceh blackout",
     "listrik padam"
+   ],
+   "views_now": 82
+  },
+  {
+   "d": "2026-12-23",
+   "id": "8RgBI-qx3ZI",
+   "topic": "Who pays for the 2026 tariff freeze: Rp245 T, 59% non-subsidized",
+   "style_note": "背景 B 深色地圖淡底＋第 0 秒 Rp245 T 大數字、紅綠分割條、補償去向長條、每 kWh 對比；16.5 秒；標題問句接觀看第 2 名「Does PLN pay more…」的問句格式",
+   "music": "Payday（YouTube 音樂庫授權）",
+   "bgtest": {
+    "type": "B"
+   },
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "頻道 0 留言可回；無人值守未在平台停留 10 分鐘看同主題影片"
+     }
+    ]
+   },
+   "tags": [
+    "tarif listrik 2026",
+    "subsidi listrik",
+    "PLN tariff",
+    "electricity subsidy Indonesia",
+    "kompensasi listrik"
    ]
   }
  ],
@@ -372,6 +464,12 @@
    "v": "eURPgQx4KPE",
    "t": "Statement",
    "style": "YouTube 音樂庫"
+  },
+  {
+   "d": "2026-12-23",
+   "v": "8RgBI-qx3ZI",
+   "t": "Payday",
+   "style": "YouTube 音樂庫授權"
   }
  ],
  "metrics": {
@@ -432,23 +530,59 @@
    ],
    "yt_views_total_shorts": 4174,
    "gsc": "本趟未讀（時間用在辯論與上片）"
+  },
+  "2026-12-23": {
+   "site": {
+    "2026-12-20": 8,
+    "2026-12-21": 6,
+    "2026-12-22": 3,
+    "2026-12-23_partial": 3
+   },
+   "yt_subs": 1,
+   "yt_videos": 9,
+   "yt_top3": [
+    [
+     "D9W2XSXvvQ8",
+     1281
+    ],
+    [
+     "TzIfD3ve-l4",
+     1225
+    ],
+    [
+     "tfiNJgTcOTo",
+     943
+    ]
+   ],
+   "yt_views_total_shorts": 4244,
+   "yt_comments": 0,
+   "gsc": "本趟未讀"
   }
  },
  "queue": [
   {
    "what": "Search Console 要求建立索引",
    "urls": [
+    "a/who-pays-indonesia-electricity-tariff-freeze-2026.html",
     "a/where-does-power-go-out-most-indonesia.html",
     "a/indonesia-villages-without-electricity-2026.html",
     "a/pln-blackout-compensation.html",
     "a/kalimantan-rolling-blackouts-end-date.html",
     "a/are-kalimantan-rolling-blackouts-over.html"
    ],
-   "why": "12/21 配額已滿；12/22 本趟未做"
+   "why": "12/21 配額已滿；12/22、12/23 本趟未做"
   },
   {
    "what": "舊 Shorts 背景音樂逐支檢查（每趟最多補 3 支）",
-   "why": "12/22 未做"
+   "why": "12/22、12/23 未做"
+  },
+  {
+   "what": "Kaltim 輪流停電是否在 12/23–24 真的停止＋賠償金額",
+   "why": "12/22 為止無官方宣布結束；明天再查，有結果就更新賠償文章 Now 站與第 4 站卡片並寫續篇"
+  },
+  {
+   "what": "2027 Q1 電價公布（約 12/31）",
+   "why": "有結果就更新 who-pays 文章 Trend 站與第 5 站 Q1 2027 卡"
   }
  ],
  "run": {
@@ -461,6 +595,11 @@
    "ok": true,
    "why": "文章 1 篇＋Shorts 1 支（含音樂 Statement）",
    "note": "SEO V2：寫 1 題（題 2）、0 跳過、題 3–6 未輪到"
+  },
+  "2026-12-23": {
+   "ok": true,
+   "why": "文章 1 篇（題 3）＋Shorts 1 支 8RgBI-qx3ZI（含音樂 Payday）",
+   "note": "SEO V2：寫 1 題、0 跳過、題 4–6 未輪到"
   }
  },
  "log": [
@@ -505,6 +644,29 @@
     "補送索引"
    ],
    "fix": "前三名仍是地圖總覽 1,281、41 小時 1,230、卡里曼丹 952；12/21 未通電村落只 50（題目離「停電」太遠）→ 今天回到停電題＋地圖＋大數字"
+  },
+  {
+   "d": "2026-12-23",
+   "done": [
+    "data.js +1 事件（Bogor GI Sentul 3.5 h）",
+    "題 3 三方辯論 2 輪＋文章上線",
+    "stations.js 第 5 站加「Who pays」子頁 3 卡",
+    "facts.js 重跑（19 事件）",
+    "Shorts 8RgBI-qx3ZI＋Payday",
+    "IndexNow 3 網址",
+    "線上 6 檔 SHA-256 相符"
+   ],
+   "stuck": [
+    "Kaltim 12/23 期限：到 12/22 仍無官方宣布結束；賠償金額仍未公布",
+    "GSC 索引與數字未讀",
+    "Grok 第 2 輪回答只讀到一半"
+   ],
+   "next": [
+    "12/24 查 Kaltim 是否停止輪流停電",
+    "題 4（輸電線進度）",
+    "補送索引"
+   ],
+   "fix": "前三名：地圖總覽 1,281、41 小時賠償 1,225、卡里曼丹是否結束 943；近兩支未通電村落 52、亞齊 82（24h）偏低 → 今天回到「錢跟你有關」的問句標題（像 41 小時賠償那支），第 0 秒大 Rp 數字"
   }
  ]
 }
