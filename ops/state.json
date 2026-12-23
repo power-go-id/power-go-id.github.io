@@ -431,15 +431,21 @@
     "ok": [
      1,
      2,
-     3,
-     4,
      5,
      6
     ],
     "miss": [
      {
+      "n": 3,
+      "why": "影片語言、標題說明語言未設定；標籤英印混用。12:40 改成英文＋全英文標籤後按儲存未生效（編輯器加音樂處理中），15:00 趟補"
+     },
+     {
+      "n": 4,
+      "why": "頻道居住國家未設定（屬帳號設定，需創辦人同意才改）"
+     },
+     {
       "n": 7,
-      "why": "頻道 0 留言可回；無人值守未在平台停留 10 分鐘看同主題影片"
+      "why": "0 則留言可回；無人值守未停留 10 分鐘"
      }
     ]
    },
@@ -561,6 +567,10 @@
  },
  "queue": [
   {
+   "what": "8RgBI-qx3ZI 設影片語言＋標題說明語言＝英文；標籤換全英文（PLN tariff, electricity subsidy Indonesia, Indonesia electricity tariff 2026, PLN compensation, Indonesia power price）",
+   "why": "12/23 12:40 儲存未生效（音樂處理中）"
+  },
+  {
    "what": "Search Console 要求建立索引",
    "urls": [
     "a/who-pays-indonesia-electricity-tariff-freeze-2026.html",
@@ -659,7 +669,8 @@
    "stuck": [
     "Kaltim 12/23 期限：到 12/22 仍無官方宣布結束；賠償金額仍未公布",
     "GSC 索引與數字未讀",
-    "Grok 第 2 輪回答只讀到一半"
+    "Grok 第 2 輪回答只讀到一半",
+    "8RgBI-qx3ZI 語言／標籤修改儲存沒生效（音樂處理中），15:00 補"
    ],
    "next": [
     "12/24 查 Kaltim 是否停止輪流停電",
