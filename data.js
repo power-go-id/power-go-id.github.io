@@ -1,6 +1,6 @@
 // Power Go Indonesia — shared data (homepage + track). Every number has a source.
 window.PG = {
-  asof: "2026-12-22",
+  asof: "2026-12-23",
   big: { cust: "96,2", custU: "jt", sales: "317,69", coal: 68, ren: 14.4 },
   // Outage incidents recorded from public reports (2026). p = province codes (BPS).
   inc: [
@@ -72,7 +72,11 @@ window.PG = {
     { id: "amb-1222", d: "2026-12-22", t: "22 Dec", p: [81], h: null, k: "gangguan",
       why: "Local network fault, 12 homes in Uritetu from 00:41 WIT; PLN UP3 Ambon repaired it", src: "porostimur.com",
       url: "https://porostimur.com/pln-ambon-gerak-cepat-tangani-mati-listrik-12-rumah-di-uritetu/",
-      city: ["Ambon"] }
+      city: ["Ambon"] },
+    { id: "bgr-1222", d: "2026-12-22", t: "22 Dec", p: [32], h: 3.5, k: "gangguan",
+      why: "Mobile transformer fire at Sentul substation from 18:59 WIB; all areas back 22:26 WIB", src: "wartaekonomi.co.id · cnbcindonesia.com",
+      url: "https://wartaekonomi.co.id/read656693/sempat-padam-35-jam-listrik-di-wilayah-bogor-akhirnya-menyala-100",
+      city: ["Bogor", "Babakan Madang", "Cibinong"] }
   ],
   // Household tariffs Rp/kWh, Q4 2026 (unchanged all 2026)
   tarif: [
