@@ -2,7 +2,7 @@
  "seo_plan": {
   "d": "2026-12-21",
   "by": "ChatGPT×Gemini×Grok 2 輪＋Claude",
-  "rule": "每天 1–5 題，依序寫；每題先三方辯論，有自己的觀點才寫，沒有就跳過換下一題",
+  "rule": "V3（創辦人 2026-12-24）：A 類，有新事實才寫，每週 2–3 篇、最多 3 篇；每題先三方辯論",
   "items": [
    {
     "n": 1,
@@ -89,17 +89,20 @@
    "method": "Borda；4 與 5 同分，5 等 2027 Q1 電價公布（約 12/31）後寫較有新聞點"
   },
   "today": {
-   "d": "2026-12-23",
-   "written": [
-    3
-   ],
+   "d": "2026-12-24",
+   "written": [],
    "skipped": [],
-   "not_reached": [
-    4,
-    5,
-    6
+   "why": "本週已 3 篇（V3 上限）；新事實（PLN 12/23 說東加 16 Dec 起無輪流停電、賠償仍未公布）只更新賠償文章 Now 站與第 4 站卡片，不寫續篇"
+  },
+  "week": {
+   "w": "2026-12-21~27",
+   "written": 3,
+   "urls": [
+    "a/indonesia-villages-without-electricity-2026.html",
+    "a/where-does-power-go-out-most-indonesia.html",
+    "a/who-pays-indonesia-electricity-tariff-freeze-2026.html"
    ],
-   "why": "一趟完成 1 題（辯論 2 輪＋文章＋影片＋上傳）；剩 3 題，下一趟起照順序寫，剩不到 3 題時請三家補題"
+   "note": "12/24 已滿 3 篇，本週不再寫新文章"
   }
  },
  "articles": [
@@ -325,7 +328,7 @@
    "id": "b7srbXI_dUs",
    "topic": "PLN owes you, stops after 41 h",
    "style_note": "黃底",
-   "views_now": 244
+   "views_now": 246
   },
   {
    "d": "2026-12-18",
@@ -347,7 +350,7 @@
    "topic": "Are Kalimantan blackouts over",
    "style_note": "",
    "views_24h": 947,
-   "views_now": 943,
+   "views_now": 944,
    "views_48h": 952
   },
   {
@@ -414,7 +417,7 @@
     "Aceh blackout",
     "listrik padam"
    ],
-   "views_now": 82
+   "views_now": 84
   },
   {
    "d": "2026-12-23",
@@ -425,7 +428,7 @@
    "bgtest": {
     "type": "B"
    },
-   "views_24h": null,
+   "views_24h": 56,
    "views_7d": null,
    "check7": {
     "ok": [
@@ -455,7 +458,47 @@
     "PLN tariff",
     "electricity subsidy Indonesia",
     "kompensasi listrik"
-   ]
+   ],
+   "views_now": 56
+  },
+  {
+   "d": "2026-12-24",
+   "id": "Gt4RRkr6stY",
+   "url": "https://youtube.com/shorts/Gt4RRkr6stY",
+   "topic": "Kalimantan blackouts over? PLN now says since 16 Dec; news saw cuts 17–18 Dec; payouts not published",
+   "article": "https://power-go-id.github.io/a/pln-blackout-compensation.html",
+   "style_note": "背景 B 深色地圖（data.js 34 省真實輪廓、東加里曼丹亮紅）＋第 0 秒 16 Dec 大數字、時間軸卡片、Rp ? 、自己記停電時數清單；16.5 秒。今天照輪測應做 A（照片），電腦沒有連接資料夾、取不到照片，改用 B。題目接前三名第 2、3 名（41 h 賠償 1,225、Kalimantan 結束了嗎 944）",
+   "music": "Spring In My Step（YouTube 音樂庫）",
+   "bgtest": {
+    "type": "B",
+    "planned": "A"
+   },
+   "tags": [
+    "Kalimantan blackout",
+    "PLN compensation",
+    "pemadaman bergilir Kaltim",
+    "Balikpapan power outage",
+    "Indonesia blackout"
+   ],
+   "lang": "en",
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "無人值守排程；自己影片沒有留言可回，沒有在平台停留 10 分鐘看同主題影片"
+     }
+    ]
+   }
   }
  ],
  "music_used": [
@@ -476,6 +519,12 @@
    "v": "8RgBI-qx3ZI",
    "t": "Payday",
    "style": "YouTube 音樂庫授權"
+  },
+  {
+   "d": "2026-12-24",
+   "v": "Gt4RRkr6stY",
+   "t": "Spring In My Step",
+   "style": "YouTube 音樂庫"
   }
  ],
  "metrics": {
@@ -563,6 +612,36 @@
    "yt_views_total_shorts": 4244,
    "yt_comments": 0,
    "gsc": "本趟未讀"
+  },
+  "subs": {
+   "2026-12-24": 1
+  },
+  "2026-12-24": {
+   "site": {
+    "2026-12-21": 6,
+    "2026-12-22": 3,
+    "2026-12-23": 4
+   },
+   "yt_subs": 1,
+   "yt_videos": 10,
+   "yt_top3": [
+    [
+     "D9W2XSXvvQ8",
+     1281
+    ],
+    [
+     "TzIfD3ve-l4",
+     1225
+    ],
+    [
+     "tfiNJgTcOTo",
+     944
+    ]
+   ],
+   "yt_views_28d": 4283,
+   "yt_comments": 0,
+   "gsc": "本趟未讀",
+   "asof": "2026-12-24 12:30"
   }
  },
  "queue": [
@@ -587,12 +666,16 @@
    "why": "12/22、12/23 未做"
   },
   {
-   "what": "Kaltim 輪流停電是否在 12/23–24 真的停止＋賠償金額",
-   "why": "12/22 為止無官方宣布結束；明天再查，有結果就更新賠償文章 Now 站與第 4 站卡片並寫續篇"
+   "what": "Kaltim 賠償金額與發放日",
+   "why": "12/23 PLN 說 16 Dec 起已無輪流停電（Kaltim Post），但 17–18 Dec 仍有新聞報導輪停；賠償金額仍未公布，Bontang 目標 2027 年 1 月有答案"
   },
   {
    "what": "2027 Q1 電價公布（約 12/31）",
    "why": "有結果就更新 who-pays 文章 Trend 站與第 5 站 Q1 2027 卡"
+  },
+  {
+   "what": "背景輪測 A（照片）",
+   "why": "12/22、12/24 都因電腦沒連接下載資料夾取不到 Pexels 照片改用 B；需要創辦人在桌面版加資料夾 Downloads，或改定只用 B"
   }
  ],
  "run": {
@@ -610,6 +693,11 @@
    "ok": true,
    "why": "文章 1 篇（題 3）＋Shorts 1 支 8RgBI-qx3ZI（含音樂 Payday）",
    "note": "SEO V2：寫 1 題、0 跳過、題 4–6 未輪到"
+  },
+  "2026-12-24": {
+   "ok": true,
+   "why": "SEO V3：本週已 3 篇不寫，賠償文章事實更新 1 頁＋Shorts 1 支 Gt4RRkr6stY（含音樂 Spring In My Step）",
+   "note": "停電事件新增 1（Sukabumi 12/23）"
   }
  },
  "log": [
@@ -678,6 +766,37 @@
     "補送索引"
    ],
    "fix": "前三名：地圖總覽 1,281、41 小時賠償 1,225、卡里曼丹是否結束 943；近兩支未通電村落 52、亞齊 82（24h）偏低 → 今天回到「錢跟你有關」的問句標題（像 41 小時賠償那支），第 0 秒大 Rp 數字"
+  },
+  {
+   "d": "2026-12-24",
+   "done": [
+    "新增事件 skb-1223",
+    "stations 第 4 站 payouts 卡 + 12/23",
+    "賠償文章 Now 站事實更新",
+    "Shorts Gt4RRkr6stY＋音樂"
+   ],
+   "stuck": [
+    "照片背景 A 取不到（無連接資料夾）"
+   ],
+   "fix": "前三名都是加里曼丹停電／賠償問句；今天續接同題（PLN 說的結束日 vs 新聞），看 24h 是否回到 900+",
+   "next": [
+    "補讀 Gt4RRkr6stY 24h 觀看",
+    "8RgBI-qx3ZI 影片語言與標籤"
+   ]
+  }
+ ],
+ "seo_edits": [
+  {
+   "d": "2026-12-24",
+   "url": "https://power-go-id.github.io/a/pln-blackout-compensation.html",
+   "w": "事實更新：Now 站第 3 卡改「PLN now says 16 Dec」、lead 改 23 Dec 說法、加 Kaltim Post 12/23 來源（標題不動）",
+   "b": {
+    "impr": 0,
+    "clicks": 0,
+    "pos": null,
+    "note": "Search Console 未讀，state 內為 0"
+   },
+   "due": "2027-01-07"
   }
  ]
 }
