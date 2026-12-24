@@ -1,6 +1,6 @@
 // Power Go Indonesia — shared data (homepage + track). Every number has a source.
 window.PG = {
-  asof: "2026-12-23",
+  asof: "2026-12-24",
   big: { cust: "96,2", custU: "jt", sales: "317,69", coal: 68, ren: 14.4 },
   // Outage incidents recorded from public reports (2026). p = province codes (BPS).
   inc: [
@@ -76,7 +76,11 @@ window.PG = {
     { id: "bgr-1222", d: "2026-12-22", t: "22 Dec", p: [32], h: 3.5, k: "gangguan",
       why: "Mobile transformer fire at Sentul substation from 18:59 WIB; all areas back 22:26 WIB", src: "wartaekonomi.co.id · cnbcindonesia.com",
       url: "https://wartaekonomi.co.id/read656693/sempat-padam-35-jam-listrik-di-wilayah-bogor-akhirnya-menyala-100",
-      city: ["Bogor", "Babakan Madang", "Cibinong"] }
+      city: ["Bogor", "Babakan Madang", "Cibinong"] },
+    { id: "skb-1223", d: "2026-12-23", t: "23 Dec", p: [32], h: null, k: "gangguan",
+      why: "Rotten palm tree fell on the line and broke a concrete pole, Cisolok–Cibareno road; PLN crew on site from 14:15 WIB", src: "detik.com",
+      url: "https://www.detik.com/jabar/berita/d-8811549/tiang-listrik-patah-di-cisolok-cibareno-sukabumi-pln-kebut-pemulihan",
+      city: ["Sukabumi", "Cisolok"] }
   ],
   // Household tariffs Rp/kWh, Q4 2026 (unchanged all 2026)
   tarif: [
