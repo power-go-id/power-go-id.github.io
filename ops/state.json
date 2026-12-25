@@ -89,10 +89,10 @@
    "method": "Borda；4 與 5 同分，5 等 2027 Q1 電價公布（約 12/31）後寫較有新聞點"
   },
   "today": {
-   "d": "2026-12-24",
+   "d": "2026-12-25",
    "written": [],
    "skipped": [],
-   "why": "本週已 3 篇（V3 上限）；新事實（PLN 12/23 說東加 16 Dec 起無輪流停電、賠償仍未公布）只更新賠償文章 Now 站與第 4 站卡片，不寫續篇"
+   "why": "本週（12/21–27）已 3 篇＝V3 上限；新事實（PLN 12/23：Mahakam 備轉 178.66 MW、賠償仍未公布）只更新第 4 站 payouts 卡；賠償文章 12/24 剛改、事實無變化不動"
   },
   "week": {
    "w": "2026-12-21~27",
@@ -499,6 +499,30 @@
      }
     ]
    }
+  },
+  {
+   "d": "2026-12-25",
+   "id": "ZQObiKSn3Ew",
+   "url": "https://youtube.com/shorts/ZQObiKSn3Ew",
+   "topic": "Same 900 VA, same Rp100,000 token: why 160 kWh vs 72 kWh?",
+   "publish": "排程 2026-12-25 20:00",
+   "made_by": "對話（審片期第一支，創辦人 12/25 確認）",
+   "s5": true,
+   "hero": {
+    "name": "黃色閃電",
+    "file": "hero/pi3d_m.py.txt（項目總機盤）",
+    "d": "2026-12-25"
+   },
+   "five": {
+    "hero": true,
+    "a1": "補貼 Rp605 vs Rp1,352",
+    "a2": "地方稅先扣 3%/5%/10% → 160/157/150 kWh",
+    "music_stop": "停在 9.3 秒"
+   },
+   "music": "The Funk（CC BY 4.0，說明欄已註明）",
+   "views_24h": null,
+   "views_7d": null,
+   "note": "RULES §43：本趟不另做、不提早公開"
   }
  ],
  "music_used": [
@@ -557,6 +581,13 @@
    "t": "Spring In My Step",
    "style": "YouTube 音樂庫",
    "note": "與 12/18 b7srbXI_dUs 同首，6 天內重複（疏失：ops/state.json 的 music_used 只記到 12/21 起 3 首，已補齊；編輯已送出無法改）"
+  },
+  {
+   "d": "2026-12-25",
+   "v": "ZQObiKSn3Ew",
+   "t": "The Funk",
+   "style": "YouTube 音樂庫 CC BY 4.0",
+   "note": "由對話加；停在 9.3 秒"
   }
  ],
  "metrics": {
@@ -674,6 +705,19 @@
    "yt_comments": 0,
    "gsc": "本趟未讀",
    "asof": "2026-12-24 12:30"
+  },
+  "2026-12-25": {
+   "gsc": {
+    "asof": "2026-12-22",
+    "src": "SEO 官方資料試算表",
+    "impr_28d": 3,
+    "clicks_28d": 0,
+    "pos": 5.0,
+    "sitemap_pages": 10,
+    "indexed": 1,
+    "sitemap_status": "等待中，上次讀取 從未",
+    "not_indexed": "9 頁都是「Google 無法辨識的網址」（還沒被發現）"
+   }
   }
  },
  "queue": [
@@ -726,6 +770,11 @@
    "ok": true,
    "why": "SEO V3：本週已 3 篇不寫，賠償文章事實更新 1 頁＋Shorts 1 支 Gt4RRkr6stY（含音樂 Spring In My Step）",
    "note": "停電事件新增 1（Sukabumi 12/23）"
+  },
+  "2026-12-25": {
+   "ok": true,
+   "why": "SEO V3：本週已 3 篇不寫、舊頁不改（只有首頁被收錄，其他頁 Google 未辨識）；Shorts ZQObiKSn3Ew 已排 20:00（含音樂 The Funk，§43 對話做）",
+   "note": "停電事件新增 2（Landak、Manado 平安夜）"
   }
  },
  "log": [
@@ -811,6 +860,24 @@
     "補讀 Gt4RRkr6stY 24h 觀看",
     "8RgBI-qx3ZI 影片語言與標籤"
    ]
+  },
+  {
+   "d": "2026-12-25",
+   "done": [
+    "data.js +2 事件（lnd-1224 Landak ~1 h、mnd-1224 Manado 平安夜）",
+    "stations 第 4 站 payouts 卡加 Mahakam 備轉 178.66 MW＋IDN Times 來源",
+    "facts.js 重跑（22 事件）",
+    "讀 GSC 官方試算表：只有首頁被收錄",
+    "記錄 12/25 Short ZQObiKSn3Ew（排程 20:00）"
+   ],
+   "stuck": [],
+   "next": [
+    "12/26 看 ZQObiKSn3Ew 24h 觀看",
+    "Kaltim 賠償金額（仍未公布）",
+    "2027 Q1 電價（約 12/31）",
+    "sitemap 從未被 Google 讀取：要求建立索引（每天最多 2 頁，§40）"
+   ],
+   "fix": "前三名仍是地圖總覽 1,281、41 h 賠償 1,225、卡里曼丹是否結束 944；12/25 新風格（5 件事＋3D 主角）首支，12/26 起照它的做法"
   }
  ],
  "seo_edits": [
