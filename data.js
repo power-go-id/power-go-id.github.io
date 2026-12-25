@@ -1,6 +1,6 @@
 // Power Go Indonesia — shared data (homepage + track). Every number has a source.
 window.PG = {
-  asof: "2026-12-24",
+  asof: "2026-12-25",
   big: { cust: "96,2", custU: "jt", sales: "317,69", coal: 68, ren: 14.4 },
   // Outage incidents recorded from public reports (2026). p = province codes (BPS).
   inc: [
@@ -80,7 +80,15 @@ window.PG = {
     { id: "skb-1223", d: "2026-12-23", t: "23 Dec", p: [32], h: null, k: "gangguan",
       why: "Rotten palm tree fell on the line and broke a concrete pole, Cisolok–Cibareno road; PLN crew on site from 14:15 WIB", src: "detik.com",
       url: "https://www.detik.com/jabar/berita/d-8811549/tiang-listrik-patah-di-cisolok-cibareno-sukabumi-pln-kebut-pemulihan",
-      city: ["Sukabumi", "Cisolok"] }
+      city: ["Sukabumi", "Cisolok"] },
+    { id: "lnd-1224", d: "2026-12-24", t: "24 Dec", p: [61], h: 1, k: "gangguan",
+      why: "Christmas Eve: Desa Mamek (Menyuke) dark for almost 1 hour; a church ran its service on a generator; PLN gave no cause", src: "nusantara-news.co",
+      url: "https://nusantara-news.co/2026/12/24/sambut-malam-natal-2026-listrik-pln-padam-hampir-satu-jam/",
+      city: ["Landak", "Menyuke"] },
+    { id: "mnd-1224", d: "2026-12-24", t: "24 Dec", p: [71], h: null, k: "gangguan",
+      why: "Christmas Eve service: power cut in parts of Manado (Tanjung Batu area), per residents and ARDILIS; no PLN statement yet", src: "cakrawalanusantara.id",
+      url: "https://cakrawalanusantara.id/2026/12/24/%E2%9A%A1-janji-keamananan-listrik-saat-natal-dinilai-ompong-ardilis-gm-pln-uid-suluttenggo-harus-jawab-kecemasan-warga/",
+      city: ["Manado"] }
   ],
   // Household tariffs Rp/kWh, Q4 2026 (unchanged all 2026)
   tarif: [
