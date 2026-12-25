@@ -459,7 +459,7 @@
     "electricity subsidy Indonesia",
     "kompensasi listrik"
    ],
-   "views_now": 56
+   "views_now": 62
   },
   {
    "d": "2026-12-24",
@@ -481,7 +481,7 @@
     "Indonesia blackout"
    ],
    "lang": "en",
-   "views_24h": null,
+   "views_24h": 40,
    "views_7d": null,
    "check7": {
     "ok": [
@@ -717,7 +717,12 @@
     "indexed": 1,
     "sitemap_status": "等待中，上次讀取 從未",
     "not_indexed": "9 頁都是「Google 無法辨識的網址」（還沒被發現）"
-   }
+   },
+   "yt_subs": 1,
+   "yt_views_28d": 4340,
+   "yt_comments": 0,
+   "yt_scheduled": "ZQObiKSn3Ew 已排定 20:00",
+   "asof": "2026-12-25 12:40"
   }
  },
  "queue": [
@@ -877,7 +882,7 @@
     "2027 Q1 電價（約 12/31）",
     "sitemap 從未被 Google 讀取：要求建立索引（每天最多 2 頁，§40）"
    ],
-   "fix": "前三名仍是地圖總覽 1,281、41 h 賠償 1,225、卡里曼丹是否結束 944；12/25 新風格（5 件事＋3D 主角）首支，12/26 起照它的做法"
+   "fix": "前三名仍是地圖總覽 1,281、41 h 賠償 1,225、卡里曼丹是否結束 944；12/25 新風格（5 件事＋3D 主角）首支，12/26 起照它的做法；Gt4RRkr6stY 24h 只有 40（平均觀看 100.6%），舊風格題目接卡里曼丹也拉不回 900+，新風格 12/26 起照 ZQObiKSn3Ew 做法"
   }
  ],
  "seo_edits": [
