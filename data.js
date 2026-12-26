@@ -1,6 +1,6 @@
 // Power Go Indonesia — shared data (homepage + track). Every number has a source.
 window.PG = {
-  asof: "2026-12-25",
+  asof: "2026-12-26",
   big: { cust: "96,2", custU: "jt", sales: "317,69", coal: 68, ren: 14.4 },
   // Outage incidents recorded from public reports (2026). p = province codes (BPS).
   inc: [
@@ -88,7 +88,11 @@ window.PG = {
     { id: "mnd-1224", d: "2026-12-24", t: "24 Dec", p: [71], h: null, k: "gangguan",
       why: "Christmas Eve service: power cut in parts of Manado (Tanjung Batu area), per residents and ARDILIS; no PLN statement yet", src: "cakrawalanusantara.id",
       url: "https://cakrawalanusantara.id/2026/12/24/%E2%9A%A1-janji-keamananan-listrik-saat-natal-dinilai-ompong-ardilis-gm-pln-uid-suluttenggo-harus-jawab-kecemasan-warga/",
-      city: ["Manado"] }
+      city: ["Manado"] },
+    { id: "tps-1224", d: "2026-12-24", t: "24 Dec", p: [12], h: null, k: "gangguan",
+      why: "Christmas Eve: power cut 5 times from 19:00 WIB during a Christmas service in Angkola Sangkunur; still off at 21:00 per residents; no PLN statement yet", src: "cakrawalanusantara.id",
+      url: "https://cakrawalanusantara.id/2026/12/25/listrik-padam-5-kali-saat-perayaan-natal-di-angkola-sangkunur-warga-kecewa-dengan-pln/",
+      city: ["Tapanuli Selatan", "Angkola Sangkunur"] }
   ],
   // Household tariffs Rp/kWh, Q4 2026 (unchanged all 2026)
   tarif: [
