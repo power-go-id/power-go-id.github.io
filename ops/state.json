@@ -328,21 +328,24 @@
    "id": "b7srbXI_dUs",
    "topic": "PLN owes you, stops after 41 h",
    "style_note": "黃底",
-   "views_now": 246
+   "views_now": 246,
+   "views_asof": "2026-12-26 13:25"
   },
   {
    "d": "2026-12-18",
    "id": "TzIfD3ve-l4",
    "topic": "Does PLN pay more after 41 h",
    "style_note": "黃底",
-   "views_now": 1225
+   "views_now": 1229,
+   "views_asof": "2026-12-26 13:25"
   },
   {
    "d": "2026-12-19",
    "id": "meJ-Zzz3mow",
    "topic": "PLN missed 6 end dates",
    "style_note": "",
-   "views_now": 163
+   "views_now": 163,
+   "views_asof": "2026-12-26 13:25"
   },
   {
    "d": "2026-12-20",
@@ -350,8 +353,9 @@
    "topic": "Are Kalimantan blackouts over",
    "style_note": "",
    "views_24h": 947,
-   "views_now": 944,
-   "views_48h": 952
+   "views_now": 946,
+   "views_48h": 952,
+   "views_asof": "2026-12-26 13:25"
   },
   {
    "d": "2026-12-21",
@@ -378,9 +382,10 @@
      }
     ]
    },
-   "views_now": 52,
+   "views_now": 54,
    "views_24h": 50,
-   "views_48h": 52
+   "views_48h": 52,
+   "views_asof": "2026-12-26 13:25"
   },
   {
    "d": "2026-12-22",
@@ -417,7 +422,8 @@
     "Aceh blackout",
     "listrik padam"
    ],
-   "views_now": 84
+   "views_now": 84,
+   "views_asof": "2026-12-26 13:25"
   },
   {
    "d": "2026-12-23",
@@ -459,7 +465,8 @@
     "electricity subsidy Indonesia",
     "kompensasi listrik"
    ],
-   "views_now": 62
+   "views_now": 64,
+   "views_asof": "2026-12-26 13:25"
   },
   {
    "d": "2026-12-24",
@@ -498,7 +505,9 @@
       "why": "無人值守排程；自己影片沒有留言可回，沒有在平台停留 10 分鐘看同主題影片"
      }
     ]
-   }
+   },
+   "views_now": 38,
+   "views_asof": "2026-12-26 13:25"
   },
   {
    "d": "2026-12-25",
@@ -520,9 +529,61 @@
     "music_stop": "停在 9.3 秒"
    },
    "music": "The Funk（CC BY 4.0，說明欄已註明）",
+   "views_24h": 8,
+   "views_7d": null,
+   "note": "RULES §43：本趟不另做、不提早公開",
+   "views_now": 8,
+   "views_asof": "2026-12-26 13:25"
+  },
+  {
+   "d": "2026-12-26",
+   "id": "FM3x8aUB4kc",
+   "url": "https://youtube.com/shorts/FM3x8aUB4kc",
+   "topic": "Christmas Eve power cut 5x: does PLN owe you? 1st hour Rp0, then 50%→500% of min bill, stops at 41 h (max Rp375,622 for 1,300 VA)",
+   "article": "https://power-go-id.github.io/a/pln-blackout-compensation.html",
+   "style_note": "新風格（5 件事＋黃色閃電 3D 主角），沿用 12/25 pi16 做法；題目接前三名第 2 名（41 h 賠償 1,229）＋當天新事件（Tapanuli Selatan 平安夜停 5 次）；12.6 秒",
+   "lang": "en",
+   "s5": true,
+   "hero": {
+    "name": "黃色閃電",
+    "file": "hero/char/powergoid.js（項目總機盤）"
+   },
+   "five": {
+    "hero": true,
+    "a1": "第 1 小時 Rp0，之後自動入帳 50%→500% 最低帳單",
+    "a2": "超過約 41 小時就不再增加（max Rp375,622，1,300 VA）",
+    "end": 2.9,
+    "hook": "平安夜停 5 次 vs PLN 付你 Rp0?",
+    "music_stop": "停在約 9.3 秒（揭曉 9.7 秒）"
+   },
+   "music": "Electro Dollars（YouTube 音樂庫授權）",
+   "tags": [
+    "PLN compensation",
+    "pemadaman listrik",
+    "kompensasi PLN",
+    "Indonesia blackout",
+    "listrik padam Natal"
+   ],
    "views_24h": null,
    "views_7d": null,
-   "note": "RULES §43：本趟不另做、不提早公開"
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "無人值守排程；自己影片 0 留言可回，未在平台停留 10 分鐘看同主題影片"
+     }
+    ]
+   },
+   "file": "ops/20261226_xmas_compensation.mp4",
+   "uploader": "as70361（Chrome）"
   }
  ],
  "music_used": [
@@ -588,6 +649,13 @@
    "t": "The Funk",
    "style": "YouTube 音樂庫 CC BY 4.0",
    "note": "由對話加；停在 9.3 秒"
+  },
+  {
+   "d": "2026-12-26",
+   "v": "FM3x8aUB4kc",
+   "t": "Electro Dollars",
+   "style": "YouTube 音樂庫授權",
+   "note": "停在約 9.3 秒；本頻道 7 天內未用過"
   }
  ],
  "metrics": {
@@ -677,7 +745,8 @@
    "gsc": "本趟未讀"
   },
   "subs": {
-   "2026-12-24": 1
+   "2026-12-24": 1,
+   "2026-12-26": 1
   },
   "2026-12-24": {
    "site": {
@@ -723,6 +792,27 @@
    "yt_comments": 0,
    "yt_scheduled": "ZQObiKSn3Ew 已排定 20:00",
    "asof": "2026-12-25 12:40"
+  },
+  "2026-12-26": {
+   "yt_subs": 1,
+   "yt_videos": 15,
+   "yt_top3": [
+    [
+     "D9W2XSXvvQ8",
+     1281
+    ],
+    [
+     "TzIfD3ve-l4",
+     1229
+    ],
+    [
+     "tfiNJgTcOTo",
+     946
+    ]
+   ],
+   "yt_comments": 0,
+   "gsc": "本趟未讀",
+   "asof": "2026-12-26 13:25"
   }
  },
  "queue": [
@@ -780,6 +870,11 @@
    "ok": true,
    "why": "SEO V3：本週已 3 篇不寫、舊頁不改（只有首頁被收錄，其他頁 Google 未辨識）；Shorts ZQObiKSn3Ew 已排 20:00（含音樂 The Funk，§43 對話做）",
    "note": "停電事件新增 2（Landak、Manado 平安夜）"
+  },
+  "2026-12-26": {
+   "ok": true,
+   "why": "SEO V3：本週（12/21–27）已 3 篇不寫、舊頁不改（賠償文章 12/24 改過鎖到 1/7，無新事實）；Shorts FM3x8aUB4kc 已公開＋音樂 Electro Dollars",
+   "note": "停電事件新增 1（tps-1224 Tapanuli Selatan 平安夜停 5 次）"
   }
  },
  "log": [
@@ -883,6 +978,25 @@
     "sitemap 從未被 Google 讀取：要求建立索引（每天最多 2 頁，§40）"
    ],
    "fix": "前三名仍是地圖總覽 1,281、41 h 賠償 1,225、卡里曼丹是否結束 944；12/25 新風格（5 件事＋3D 主角）首支，12/26 起照它的做法；Gt4RRkr6stY 24h 只有 40（平均觀看 100.6%），舊風格題目接卡里曼丹也拉不回 900+，新風格 12/26 起照 ZQObiKSn3Ew 做法"
+  },
+  {
+   "d": "2026-12-26",
+   "done": [
+    "data.js +1 事件（tps-1224 Angkola Sangkunur 平安夜停 5 次）",
+    "facts.js 重跑（23 事件）",
+    "Shorts FM3x8aUB4kc（as70361 上傳）＋Electro Dollars 停 9.3 秒",
+    "補讀 9 支舊片觀看"
+   ],
+   "stuck": [
+    "Kaltim 賠償金額仍未公布；PLN 23 Dec 說 16 Dec 起無輪停（已記）",
+    "Search Console 要求建立索引本趟未做（時間優先給影片）"
+   ],
+   "next": [
+    "12/27 看 FM3x8aUB4kc 24h",
+    "2027 Q1 電價（約 12/31）",
+    "下週一（12/28）起新一週 SEO 額度：題 4 輸電線或賠償續篇（有新事實才寫）"
+   ],
+   "fix": "前三名仍是地圖總覽 1,281、41 h 賠償 1,229、卡里曼丹是否結束 946；12/25 新風格首支 ZQObiKSn3Ew 17 小時只 8 次（題目是電價，離停電遠）→ 今天新風格＋回到前三名的 41 h 賠償題，看 24h 能否回到 900+"
   }
  ],
  "seo_edits": [
