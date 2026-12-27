@@ -314,22 +314,24 @@
    "style_note": "黃底",
    "views_24h": null,
    "views_7d": null,
-   "views_now": 1281
+   "views_now": 1290,
+   "views_asof": "2026-12-27 13:20"
   },
   {
    "d": "2026-12-17",
    "id": "_ZQ__g2sc_I",
    "topic": "Rp100,000 = how many kWh",
    "style_note": "黃底",
-   "views_now": 254
+   "views_now": 259,
+   "views_asof": "2026-12-27 13:20"
   },
   {
    "d": "2026-12-18",
    "id": "b7srbXI_dUs",
    "topic": "PLN owes you, stops after 41 h",
    "style_note": "黃底",
-   "views_now": 246,
-   "views_asof": "2026-12-26 13:25"
+   "views_now": 247,
+   "views_asof": "2026-12-27 13:20"
   },
   {
    "d": "2026-12-18",
@@ -337,7 +339,7 @@
    "topic": "Does PLN pay more after 41 h",
    "style_note": "黃底",
    "views_now": 1229,
-   "views_asof": "2026-12-26 13:25"
+   "views_asof": "2026-12-27 13:20"
   },
   {
    "d": "2026-12-19",
@@ -345,7 +347,7 @@
    "topic": "PLN missed 6 end dates",
    "style_note": "",
    "views_now": 163,
-   "views_asof": "2026-12-26 13:25"
+   "views_asof": "2026-12-27 13:20"
   },
   {
    "d": "2026-12-20",
@@ -355,7 +357,7 @@
    "views_24h": 947,
    "views_now": 946,
    "views_48h": 952,
-   "views_asof": "2026-12-26 13:25"
+   "views_asof": "2026-12-27 13:20"
   },
   {
    "d": "2026-12-21",
@@ -382,10 +384,10 @@
      }
     ]
    },
-   "views_now": 54,
+   "views_now": 57,
    "views_24h": 50,
    "views_48h": 52,
-   "views_asof": "2026-12-26 13:25"
+   "views_asof": "2026-12-27 13:20"
   },
   {
    "d": "2026-12-22",
@@ -423,7 +425,7 @@
     "listrik padam"
    ],
    "views_now": 84,
-   "views_asof": "2026-12-26 13:25"
+   "views_asof": "2026-12-27 13:20"
   },
   {
    "d": "2026-12-23",
@@ -466,7 +468,7 @@
     "kompensasi listrik"
    ],
    "views_now": 64,
-   "views_asof": "2026-12-26 13:25"
+   "views_asof": "2026-12-27 13:20"
   },
   {
    "d": "2026-12-24",
@@ -507,7 +509,7 @@
     ]
    },
    "views_now": 38,
-   "views_asof": "2026-12-26 13:25"
+   "views_asof": "2026-12-27 13:20"
   },
   {
    "d": "2026-12-25",
@@ -532,8 +534,9 @@
    "views_24h": 8,
    "views_7d": null,
    "note": "RULES §43：本趟不另做、不提早公開",
-   "views_now": 8,
-   "views_asof": "2026-12-26 13:25"
+   "views_now": 13,
+   "views_asof": "2026-12-27 13:20",
+   "views_48h": 13
   },
   {
    "d": "2026-12-26",
@@ -564,7 +567,7 @@
     "Indonesia blackout",
     "listrik padam Natal"
    ],
-   "views_24h": null,
+   "views_24h": 511,
    "views_7d": null,
    "check7": {
     "ok": [
@@ -583,7 +586,62 @@
     ]
    },
    "file": "ops/20261226_xmas_compensation.mp4",
-   "uploader": "as70361（Chrome）"
+   "uploader": "as70361（Chrome）",
+   "views_now": 498,
+   "views_asof": "2026-12-27 13:20",
+   "avg_view_pct_24h": 156.1
+  },
+  {
+   "d": "2026-12-27",
+   "id": "F-o_mX4HOfM",
+   "url": "https://youtube.com/shorts/F-o_mX4HOfM",
+   "topic": "Same 52 dark hours: Rp375,622 (one month, stops at ~41 h) vs Rp450,746 (26 h Dec + 26 h Jan, count restarts monthly); hook tag 26 Dec Pasuruan outage",
+   "article": "https://power-go-id.github.io/a/pln-blackout-compensation.html",
+   "title": "Power out 52 hours: does PLN owe you Rp375,622 or Rp450,746? #Indonesia #PLN #shorts",
+   "style_note": "新風格 5 件事＋黃色閃電；照 loop.json 12/27 next：停電＋PLN 要不要賠、標題放時數；第 0 秒兩個 Rp 金額並排反差＋26 Dec Pasuruan 新事件標籤；12.0 秒（比 12/26 短 0.6 秒）",
+   "lang": "en",
+   "s5": true,
+   "hero": {
+    "name": "黃色閃電",
+    "file": "hero/char/powergoid.js（項目總機盤）"
+   },
+   "five": {
+    "hero": true,
+    "a1": "一個月內約 41 小時後不再增加，最多 Rp375,622（1,300 VA，最低帳單 500%）",
+    "a2": "每月重新計算：12 月 26 h＋1 月 26 h＝Rp450,746（多 Rp75,124）",
+    "end": 2.3,
+    "hook": "同樣停 52 小時，Rp375,622 vs Rp450,746",
+    "music_stop": "停在約 9.3 秒（揭曉 9.7 秒）"
+   },
+   "music": "Chariots of War（YouTube 音樂庫，免註明）",
+   "tags": [
+    "PLN compensation",
+    "kompensasi PLN",
+    "pemadaman listrik",
+    "Indonesia blackout",
+    "listrik padam"
+   ],
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "無人值守排程；本頻道 0 則留言可回，未在平台停留 10 分鐘看同主題影片"
+     }
+    ]
+   },
+   "file": "ops/20261227_52h_split_month.mp4",
+   "uploader": "as70361（Chrome）",
+   "src_html": "本機 /home/claude/yt/pg52.html（沿用 hero/pi16 做法）"
   }
  ],
  "music_used": [
@@ -656,6 +714,13 @@
    "t": "Electro Dollars",
    "style": "YouTube 音樂庫授權",
    "note": "停在約 9.3 秒；本頻道 7 天內未用過"
+  },
+  {
+   "d": "2026-12-27",
+   "v": "F-o_mX4HOfM",
+   "t": "Chariots of War",
+   "style": "YouTube 音樂庫授權",
+   "note": "停在約 9.3 秒；波形從 0 秒就有；本頻道首次使用"
   }
  ],
  "metrics": {
@@ -746,7 +811,8 @@
   },
   "subs": {
    "2026-12-24": 1,
-   "2026-12-26": 1
+   "2026-12-26": 1,
+   "2026-12-27": 2
   },
   "2026-12-24": {
    "site": {
@@ -813,6 +879,29 @@
    "yt_comments": 0,
    "gsc": "本趟未讀",
    "asof": "2026-12-26 13:25"
+  },
+  "2026-12-27": {
+   "yt_subs": 2,
+   "yt_videos": 16,
+   "yt_top3": [
+    [
+     "D9W2XSXvvQ8",
+     1290
+    ],
+    [
+     "TzIfD3ve-l4",
+     1229
+    ],
+    [
+     "tfiNJgTcOTo",
+     946
+    ]
+   ],
+   "yt_views_28d": 4736,
+   "yt_watch_h_28d": 5.2,
+   "yt_comments": 0,
+   "gsc": "本趟未讀",
+   "asof": "2026-12-27 13:20"
   }
  },
  "queue": [
@@ -829,10 +918,6 @@
    "why": "12/21 配額已滿；12/22、12/23 本趟未做"
   },
   {
-   "what": "舊 Shorts 背景音樂逐支檢查（每趟最多補 3 支）",
-   "why": "12/22、12/23 未做"
-  },
-  {
    "what": "Kaltim 賠償金額與發放日",
    "why": "12/23 PLN 說 16 Dec 起已無輪流停電（Kaltim Post），但 17–18 Dec 仍有新聞報導輪停；賠償金額仍未公布，Bontang 目標 2027 年 1 月有答案"
   },
@@ -843,6 +928,10 @@
   {
    "what": "背景輪測 A（照片）",
    "why": "12/22、12/24 都因電腦沒連接下載資料夾取不到 Pexels 照片改用 B；需要創辦人在桌面版加資料夾 Downloads，或改定只用 B"
+  },
+  {
+   "what": "舊 Shorts 背景音樂逐支檢查（每趟最多補 3 支）",
+   "why": "12/22 起各趟未做"
   }
  ],
  "run": {
@@ -875,6 +964,11 @@
    "ok": true,
    "why": "SEO V3：本週（12/21–27）已 3 篇不寫、舊頁不改（賠償文章 12/24 改過鎖到 1/7，無新事實）；Shorts FM3x8aUB4kc 已公開＋音樂 Electro Dollars",
    "note": "停電事件新增 1（tps-1224 Tapanuli Selatan 平安夜停 5 次）"
+  },
+  "2026-12-27": {
+   "ok": true,
+   "why": "SEO V3：本週（12/21–27）已 3 篇＝上限，不寫；舊頁 14 天鎖／只有首頁收錄，不改；Shorts F-o_mX4HOfM 已公開＋音樂 Chariots of War（停 9.3 秒）",
+   "note": "停電事件新增 1（pas-1226 Pasuruan 26 Dec）；長片暫停"
   }
  },
  "log": [
@@ -997,6 +1091,26 @@
     "下週一（12/28）起新一週 SEO 額度：題 4 輸電線或賠償續篇（有新事實才寫）"
    ],
    "fix": "前三名仍是地圖總覽 1,281、41 h 賠償 1,229、卡里曼丹是否結束 946；12/25 新風格首支 ZQObiKSn3Ew 17 小時只 8 次（題目是電價，離停電遠）→ 今天新風格＋回到前三名的 41 h 賠償題，看 24h 能否回到 900+"
+  },
+  {
+   "d": "2026-12-27",
+   "done": [
+    "data.js +1 事件（pas-1226 Pasuruan，倒樹斷線，時長未報）",
+    "facts.js 重跑（24 事件）",
+    "Shorts F-o_mX4HOfM（as70361 Chrome 上傳）＋Chariots of War 停 9.3 秒",
+    "補讀 13 支觀看；FM3x8aUB4kc 24h 511 次、平均觀看 156.1%",
+    "留言 0 則"
+   ],
+   "stuck": [
+    "Kaltim 賠償金額仍未公布（12/25–27 搜尋無新消息）",
+    "Search Console 要求建立索引本趟未做"
+   ],
+   "next": [
+    "12/28 看 F-o_mX4HOfM 24h",
+    "新一週（12/28–1/3）SEO 額度 3：賠償續篇（等金額）／題 4 輸電線，有新事實才寫",
+    "2027 Q1 電價（約 12/31）"
+   ],
+   "fix": "學到：12/26 FM3x8aUB4kc（剛發生的平安夜停電＋PLN 要不要賠＋標題有次數）24h 511 次、平均觀看 156%，是 base 253 的 2 倍；12/25 電價換算只有 13。紅燈的 3 支低分都是電價／統計題，停電＋賠錢題回到 500 級。下一支改：照 loop next 保留「停電＋PLN 賠多少」，今天只換題目（52 小時跨月多賠 Rp75,124，接新年）、片長 12.6→12.0 秒；明天看 24h 是否仍 ≥250，若低於一半就回到「剛發生的事件次數」當第 0 秒大字"
   }
  ],
  "seo_edits": [
