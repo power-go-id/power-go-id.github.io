@@ -118,7 +118,8 @@
    "clicks": 0,
    "pos": null,
    "asof": "2026-12-19",
-   "tag": "⚪ 第3天0曝光；12/21 要求索引配額已滿，12/22 補送"
+   "tag": "⚪ 第3天0曝光；12/21 要求索引配額已滿，12/22 補送",
+   "updated": "2026-12-28"
   },
   {
    "d": "2026-12-19",
@@ -642,6 +643,90 @@
    "file": "ops/20261227_52h_split_month.mp4",
    "uploader": "as70361（Chrome）",
    "src_html": "本機 /home/claude/yt/pg52.html（沿用 hero/pi16 做法）"
+  },
+  {
+   "d": "2026-12-28",
+   "id": "jfxl3PT3UkQ",
+   "topic": "Atuka 聖誕停電 3 天，PLN 要不要賠",
+   "title": "No power for 3 days at Christmas: does PLN owe them money? #Indonesia #PLN #shorts",
+   "publish": "2026-12-28 17:00",
+   "style_note": "5 件事；照 12/28 檢討標題只留一個數字（3 天），不放金額",
+   "lang": "en",
+   "s5": true,
+   "hero": {
+    "name": "黃色閃電",
+    "file": "hero/char/powergoid.js（項目總機盤）"
+   },
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "無人值守排程；未在平台停留 10 分鐘看同主題影片"
+     }
+    ]
+   },
+   "uploader": "as70361（Chrome）",
+   "five": {
+    "hero": true,
+    "a1": "一般規則：停越久賠越多，超過約 41 小時＝最低帳單 500%",
+    "a2": "不是 PLN 疏失可以不賠：PLN 說電廠遭攻擊，等安全才能修",
+    "end": 3.2,
+    "hook": "聖誕停電 3 天，PLN 可能賠 Rp0",
+    "music_stop": "停在約 9.3 秒（揭曉 9.7 秒）"
+   },
+   "music": "Blue Skies（YouTube 音樂庫，免註明）"
+  },
+  {
+   "d": "2026-12-28",
+   "id": "wD1V1yXY4lU",
+   "topic": "東加里曼丹賠償 50–500%，500% 是什麼的 500%",
+   "title": "PLN says up to 500% back for blackouts. 500% of what? #Indonesia #PLN #shorts",
+   "publish": "2026-12-29 12:00",
+   "style_note": "5 件事；標題只留一個數字（500%）",
+   "lang": "en",
+   "s5": true,
+   "hero": {
+    "name": "黃色閃電",
+    "file": "hero/char/powergoid.js（項目總機盤）"
+   },
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "無人值守排程；未在平台停留 10 分鐘看同主題影片"
+     }
+    ]
+   },
+   "uploader": "as70361（Chrome）",
+   "five": {
+    "hero": true,
+    "a1": "是最低帳單的 500%，不是你的帳單",
+    "a2": "一個月停超過 41 小時才有 500%，每月重新計算；停 3 小時內只有 50%",
+    "end": 3.0,
+    "hook": "最多退 500%，500% of WHAT?!",
+    "music_stop": "停在約 9.3 秒（揭曉 9.7 秒）"
+   },
+   "music": "Eyes of Glory（YouTube 音樂庫，免註明）"
   }
  ],
  "music_used": [
@@ -721,6 +806,20 @@
    "t": "Chariots of War",
    "style": "YouTube 音樂庫授權",
    "note": "停在約 9.3 秒；波形從 0 秒就有；本頻道首次使用"
+  },
+  {
+   "d": "2026-12-28",
+   "v": "jfxl3PT3UkQ",
+   "t": "Blue Skies",
+   "style": "YouTube 音樂庫授權",
+   "note": "停在約 9.3 秒；重開編輯器看過波形；開頭約 0.2 秒較小聲"
+  },
+  {
+   "d": "2026-12-29",
+   "v": "wD1V1yXY4lU",
+   "t": "Eyes of Glory",
+   "style": "YouTube 音樂庫授權",
+   "note": "停在約 9.3 秒；重開編輯器看過波形"
   }
  ],
  "metrics": {
@@ -902,6 +1001,14 @@
    "yt_comments": 0,
    "gsc": "本趟未讀",
    "asof": "2026-12-27 13:20"
+  },
+  "2026-12-28": {
+   "yt_subs": 2,
+   "yt_views_28d": 4949,
+   "yt_watch_h_28d": 5.4,
+   "yt_comments": null,
+   "gsc": "本趟未檢查",
+   "asof": "2026-12-28 15:45"
   }
  },
  "queue": [
@@ -969,6 +1076,11 @@
    "ok": true,
    "why": "SEO V3：本週（12/21–27）已 3 篇＝上限，不寫；舊頁 14 天鎖／只有首頁收錄，不改；Shorts F-o_mX4HOfM 已公開＋音樂 Chariots of War（停 9.3 秒）",
    "note": "停電事件新增 1（pas-1226 Pasuruan 26 Dec）；長片暫停"
+  },
+  "2026-12-28": {
+   "ok": true,
+   "why": "補漏趟：Shorts 2 支（今天 17:00、明天 12:00）＋音樂；停電事件＋賠償事實更新 1 頁",
+   "note": "今天 11:35 那趟沒有紀錄，影片延到 17:00；停電事件新增 1（atk-1226 Atuka）；A 類本週還沒寫新文章"
   }
  },
  "log": [
@@ -1111,6 +1223,24 @@
     "2027 Q1 電價（約 12/31）"
    ],
    "fix": "學到：12/26 FM3x8aUB4kc（剛發生的平安夜停電＋PLN 要不要賠＋標題有次數）24h 511 次、平均觀看 156%，是 base 253 的 2 倍；12/25 電價換算只有 13。紅燈的 3 支低分都是電價／統計題，停電＋賠錢題回到 500 級。下一支改：照 loop next 保留「停電＋PLN 賠多少」，今天只換題目（52 小時跨月多賠 Rp75,124，接新年）、片長 12.6→12.0 秒；明天看 24h 是否仍 ≥250，若低於一半就回到「剛發生的事件次數」當第 0 秒大字"
+  },
+  {
+   "d": "2026-12-28",
+   "done": [
+    "data.js +1 事件（atk-1226 Atuka）",
+    "stations.js 與賠償文章：PLN 12/23 說賠償 50%–500%（ANTARA）",
+    "facts.js 重跑",
+    "Shorts jfxl3PT3UkQ、wD1V1yXY4lU"
+   ],
+   "stuck": [
+    "Search Console 這一趟未檢查"
+   ],
+   "next": [
+    "追 Atuka 有沒有復電、有沒有賠償決定",
+    "Kaltim 賠償發放日",
+    "2027 Q1 電價（約 12/31）"
+   ],
+   "fix": "照 12/28 檢討：F-o_mX4HOfM 標題放兩個盾幣金額只有 90 次，今天兩支標題都只留一個數字（3 天、500%）；挑最新停電的地點"
   }
  ],
  "seo_edits": [
@@ -1125,6 +1255,18 @@
     "note": "Search Console 未讀，state 內為 0"
    },
    "due": "2027-01-07"
+  },
+  {
+   "d": "2026-12-28",
+   "url": "https://power-go-id.github.io/a/pln-blackout-compensation.html",
+   "w": "只更新事實：加 PLN 12/23 說賠償 50%–500%（ANTARA），標題不動",
+   "b": {
+    "impr": null,
+    "clicks": null,
+    "pos": null,
+    "note": "本趟未讀"
+   },
+   "due": "2027-01-11"
   }
  ]
 }
