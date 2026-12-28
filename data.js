@@ -1,6 +1,6 @@
 // Power Go Indonesia — shared data (homepage + track). Every number has a source.
 window.PG = {
-  asof: "2026-12-27",
+  asof: "2026-12-28",
   big: { cust: "96,2", custU: "jt", sales: "317,69", coal: 68, ren: 14.4 },
   // Outage incidents recorded from public reports (2026). p = province codes (BPS).
   inc: [
@@ -96,7 +96,11 @@ window.PG = {
     { id: "pas-1226", d: "2026-12-26", t: "26 Dec", p: [35], h: null, k: "gangguan",
       why: "Fallen tree broke a line on Jl. Raya Sidogiri–Wonorejo (Kraton) after midnight; PLN fixed wider outages in town first, so this repair waited; duration not reported", src: "jawatimurnews.com",
       url: "https://www.jawatimurnews.com/2026/12/pln-prioritaskan-gangguan-meluas.html",
-      city: ["Pasuruan", "Kraton"] }
+      city: ["Pasuruan", "Kraton"] },
+    { id: "atk-1226", d: "2026-12-26", t: "26–28 Dec", p: [91], h: null, k: "gangguan",
+      why: "Atuka (Central Mimika, Central Papua): residents say no power for 3 days over Christmas; still off on 27 Dec night. PLN Timika: the plant was attacked, crews wait until the site is safe", src: "antarpapua.com",
+      url: "https://antarpapua.com/natal-gelap-di-atuka-tiga-hari-tanpa-listrik-warga-rayakan-natal-dalam-kegelapan/",
+      city: ["Mimika", "Atuka"] }
   ],
   // Household tariffs Rp/kWh, Q4 2026 (unchanged all 2026)
   tarif: [
