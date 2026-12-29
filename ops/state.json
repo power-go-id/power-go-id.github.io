@@ -89,20 +89,25 @@
    "method": "Borda；4 與 5 同分，5 等 2027 Q1 電價公布（約 12/31）後寫較有新聞點"
   },
   "today": {
-   "d": "2026-12-25",
+   "d": "2026-12-29",
    "written": [],
-   "skipped": [],
-   "why": "本週（12/21–27）已 3 篇＝V3 上限；新事實（PLN 12/23：Mahakam 備轉 178.66 MW、賠償仍未公布）只更新第 4 站 payouts 卡；賠償文章 12/24 剛改、事實無變化不動"
+   "skipped": [
+    {
+     "zh": "計畫停電賠不賠",
+     "why": "賠償頁已寫「計畫維護免賠、要 24 小時前通知」，沒有新的原創觀點"
+    },
+    {
+     "zh": "2027 Q1 電價",
+     "why": "到 12/29 還沒公布，等公布再寫"
+    }
+   ],
+   "why": "沒有夠強的新事實，三家辯論沒做；只更新賠償頁現況"
   },
   "week": {
-   "w": "2026-12-21~27",
-   "written": 3,
-   "urls": [
-    "a/indonesia-villages-without-electricity-2026.html",
-    "a/where-does-power-go-out-most-indonesia.html",
-    "a/who-pays-indonesia-electricity-tariff-freeze-2026.html"
-   ],
-   "note": "12/24 已滿 3 篇，本週不再寫新文章"
+   "w": "2026-12-28~2027-01-03",
+   "written": 0,
+   "urls": [],
+   "note": "額度 3 篇，等 2027 Q1 電價公布或 Kaltim 賠償核定"
   }
  },
  "articles": [
@@ -117,9 +122,10 @@
    "impr": 0,
    "clicks": 0,
    "pos": null,
-   "asof": "2026-12-19",
+   "asof": "2026-12-28",
    "tag": "⚪ 第3天0曝光；12/21 要求索引配額已滿，12/22 補送",
-   "updated": "2026-12-28"
+   "updated": "2026-12-29",
+   "indexnow": "2026-12-29"
   },
   {
    "d": "2026-12-19",
@@ -131,7 +137,7 @@
    "impr": 0,
    "clicks": 0,
    "pos": null,
-   "asof": "2026-12-19",
+   "asof": "2026-12-28",
    "tag": "⚪"
   },
   {
@@ -144,7 +150,7 @@
    "impr": 0,
    "clicks": 0,
    "pos": null,
-   "asof": "2026-12-19",
+   "asof": "2026-12-28",
    "tag": "⚪"
   },
   {
@@ -157,7 +163,7 @@
    "impr": 0,
    "clicks": 0,
    "pos": null,
-   "asof": "2026-12-19",
+   "asof": "2026-12-28",
    "tag": "新",
    "indexnow": "2026-12-21",
    "gsc_req": "配額已滿，12/22 補送",
@@ -209,7 +215,7 @@
    "impr": 0,
    "clicks": 0,
    "pos": null,
-   "asof": null,
+   "asof": "2026-12-28",
    "tag": "新",
    "indexnow": "2026-12-22",
    "debate": {
@@ -262,7 +268,7 @@
    "impr": 0,
    "clicks": 0,
    "pos": null,
-   "asof": null,
+   "asof": "2026-12-28",
    "tag": "新",
    "indexnow": "2026-12-23",
    "debate": {
@@ -727,6 +733,48 @@
     "music_stop": "停在約 9.3 秒（揭曉 9.7 秒）"
    },
    "music": "Eyes of Glory（YouTube 音樂庫，免註明）"
+  },
+  {
+   "d": "2026-12-29",
+   "id": "HYnhMIO5yb0",
+   "topic": "Mojokerto 計畫停電 6 小時，PLN 要不要賠",
+   "title": "PLN turned the power off for 6 hours. Does it owe you money? #Indonesia #PLN #shorts",
+   "publish": "2026-12-30 12:00",
+   "style_note": "5 件事；標題只留一個數字（6 小時）",
+   "lang": "en",
+   "s5": true,
+   "hero": {
+    "name": "黃色閃電",
+    "file": "hero/char/powergoid.js（項目總機盤）"
+   },
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "無人值守排程；未在平台停留 10 分鐘看同主題影片"
+     }
+    ]
+   },
+   "uploader": "as70361（Chrome）",
+   "five": {
+    "hero": true,
+    "a1": "突發故障停 6 小時＝最低帳單 100%",
+    "a2": "這次是計畫換變壓器、4 天多前就公告，規定免賠",
+    "end": 3.1,
+    "hook": "6 HOURS, NO POWER / PLN pays Rp0?!",
+    "music_stop": "停在約 9.3 秒（揭曉 9.7 秒）"
+   },
+   "music": "If I Had a Chicken（YouTube 音樂庫，免註明）"
   }
  ],
  "music_used": [
@@ -820,6 +868,13 @@
    "t": "Eyes of Glory",
    "style": "YouTube 音樂庫授權",
    "note": "停在約 9.3 秒；重開編輯器看過波形"
+  },
+  {
+   "d": "2026-12-30",
+   "v": "HYnhMIO5yb0",
+   "t": "If I Had a Chicken",
+   "style": "YouTube 音樂庫授權",
+   "note": "停在約 9.3 秒，開頭空白剪掉；重開編輯器看過波形，0 秒就有聲音"
   }
  ],
  "metrics": {
@@ -911,7 +966,8 @@
   "subs": {
    "2026-12-24": 1,
    "2026-12-26": 1,
-   "2026-12-27": 2
+   "2026-12-27": 2,
+   "2026-12-29": 2
   },
   "2026-12-24": {
    "site": {
@@ -1009,6 +1065,41 @@
    "yt_comments": null,
    "gsc": "本趟未檢查",
    "asof": "2026-12-28 15:45"
+  },
+  "2026-12-29": {
+   "site": {
+    "2026-12-27": 1,
+    "2026-12-28": 0
+   },
+   "yt_subs": 2,
+   "yt_videos": 14,
+   "yt_top3": [
+    [
+     "D9W2XSXvvQ8",
+     1291
+    ],
+    [
+     "TzIfD3ve-l4",
+     1229
+    ],
+    [
+     "tfiNJgTcOTo",
+     951
+    ]
+   ],
+   "yt_views_total_shorts": 5066,
+   "yt_comments": 0,
+   "gsc": {
+    "asof": "2026-12-28",
+    "src": "SEO 官方資料試算表",
+    "impr_28d": 4,
+    "clicks_28d": 0,
+    "pos": 6.0,
+    "indexed": 1,
+    "sitemap_pages": 10,
+    "not_indexed": "9 頁「Google 無法辨識的網址」"
+   },
+   "asof": "2026-12-29 11:52"
   }
  },
  "queue": [
@@ -1081,6 +1172,11 @@
    "ok": true,
    "why": "補漏趟：Shorts 2 支（今天 17:00、明天 12:00）＋音樂；停電事件＋賠償事實更新 1 頁",
    "note": "今天 11:35 那趟沒有紀錄，影片延到 17:00；停電事件新增 1（atk-1226 Atuka）；A 類本週還沒寫新文章"
+  },
+  "2026-12-29": {
+   "ok": true,
+   "why": "今天那支已公開（12:01 看過）；明天 12:00 已排 HYnhMIO5yb0；停電事件＋2；賠償頁現況更新",
+   "note": "A 類本週還沒寫新文章（沒有新事實）"
   }
  },
  "log": [
@@ -1241,6 +1337,26 @@
     "2027 Q1 電價（約 12/31）"
    ],
    "fix": "照 12/28 檢討：F-o_mX4HOfM 標題放兩個盾幣金額只有 90 次，今天兩支標題都只留一個數字（3 天、500%）；挑最新停電的地點"
+  },
+  {
+   "d": "2026-12-29",
+   "done": [
+    "data.js +2 事件（pkb-1228 Pangkalan Bun 電桿倒、mjk-1229 Mojokerto 計畫停電 6 小時）",
+    "stations.js、賠償頁：Bontang 12/27 再催 PLN",
+    "track.html 卡里曼丹卡改成 PLN 說 12/16 起沒有輪停（原本還寫 12/23 目標）",
+    "Shorts HYnhMIO5yb0",
+    "IndexNow 送 3 個網址"
+   ],
+   "stuck": [
+    "9 頁還沒被 Google 收錄，這一趟沒要求建立索引（配額㗊品先用）",
+    "Batam 12/27 停電只有幾秒，沒收進地圖"
+   ],
+   "next": [
+    "追 2027 Q1 電價（約 12/31）",
+    "追 Atuka 復電與賠償",
+    "Kaltim 賠償（1 月中）"
+   ],
+   "fix": "jfxl3PT3UkQ 約 19 小時 66 次，還早不下判斷；照檢討：標題只留一個數字（6 小時）、不放盾幣金額；換成當天停電的地點（東爪哇 Mojokerto）"
   }
  ],
  "seo_edits": [
@@ -1267,6 +1383,18 @@
     "note": "本趟未讀"
    },
    "due": "2027-01-11"
+  },
+  {
+   "d": "2026-12-29",
+   "url": "https://power-go-id.github.io/a/pln-blackout-compensation.html",
+   "w": "只更新事實：Bontang 副市長 12/27 再催，1/10–15 可能再約談 PLN；標題不動",
+   "b": {
+    "impr": 0,
+    "clicks": 0,
+    "pos": null,
+    "note": "SEO 官方資料試算表 12/28：未收錄"
+   },
+   "due": "2027-01-12"
   }
  ]
 }
