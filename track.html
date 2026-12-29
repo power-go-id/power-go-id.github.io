@@ -193,7 +193,7 @@ const st4=S[3];st4.key=String(D.inc.length);
 st4.subs[0].cards=[
  {b:'info',bt:'2026',t:'Outages logged',big:String(D.inc.length),u:'events',p:'Large or repeated outages in public reports this year.',d:{q:'Open row 1 at the bottom for the full list.',log:NEW,src:[]}},
  {b:'late',bt:'Hit',t:'Provinces hit',big:String(prov.size),u:'/ 38',p:[...prov].map(p=>NM[p]||p).join(' · '),d:{q:'Provinces with at least one logged outage in 2026.',tl:[],k:[],src:[]}},
- {b:'late',bt:'Ongoing',t:'Kalimantan rotations',big:'23 Dec',u:'PLN target',p:'Rolling cuts since June; earlier target dates were missed.',d:{q:'Kalimantan grid deficit while plants are repaired.',log:kal,src:[],a:['Are they over? Region map →','a/are-kalimantan-rolling-blackouts-over.html']}}];
+ {b:'late',bt:'Watch',t:'Kalimantan rotations',big:'16 Dec',u:'PLN: none since',p:'Rolling cuts since June. News still reported cuts on 17–18 Dec.',d:{q:'Kalimantan grid deficit while plants are repaired.',log:kal,src:[],a:['Are they over? Region map →','a/are-kalimantan-rolling-blackouts-over.html']}}];
 const mt=Math.max(...D.tarif.map(t=>t.r));
 S[4].subs[0].cards=D.tarif.map(t=>({b:/subsid/.test(t.g)?'info':(t.va==='1.300'?'rev':'info'),bt:/subsid/.test(t.g)?'Subsidized':t.g,t:t.va+' VA',big:t.r.toLocaleString('en-US',{minimumFractionDigits:t.r%1?2:0}),u:'Rp/kWh',p:'Same rate Q1–Q4 2026.',d:{q:'Rp100,000 buys '+(100000/t.r).toFixed(1)+' kWh at this rate.',tl:[],k:[[(100000/t.r).toFixed(1),'kWh per Rp100k']],src:[[D.tarifSrc.src,D.tarifSrc.url]],a:['Bill calculator →','index.html#calc']}}));
 let cur=[0,0],sel=0;

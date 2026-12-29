@@ -1,6 +1,6 @@
 // Power Go Indonesia — shared data (homepage + track). Every number has a source.
 window.PG = {
-  asof: "2026-12-28",
+  asof: "2026-12-29",
   big: { cust: "96,2", custU: "jt", sales: "317,69", coal: 68, ren: 14.4 },
   // Outage incidents recorded from public reports (2026). p = province codes (BPS).
   inc: [
@@ -100,7 +100,15 @@ window.PG = {
     { id: "atk-1226", d: "2026-12-26", t: "26–28 Dec", p: [91], h: null, k: "gangguan",
       why: "Atuka (Central Mimika, Central Papua): residents say no power for 3 days over Christmas; still off on 27 Dec night. PLN Timika: the plant was attacked, crews wait until the site is safe", src: "antarpapua.com",
       url: "https://antarpapua.com/natal-gelap-di-atuka-tiga-hari-tanpa-listrik-warga-rayakan-natal-dalam-kegelapan/",
-      city: ["Mimika", "Atuka"] }
+      city: ["Mimika", "Atuka"] },
+    { id: "pkb-1228", d: "2026-12-28", t: "28 Dec", p: [62], h: null, k: "gangguan",
+      why: "A power pole fell on Jl. Karanganyar, Pangkalan Bun; PLN cut power nearby so crews could work. PLN: ditch widening likely washed out the soil under the pole; duration not reported", src: "kaltengonline.com",
+      url: "https://kaltengonline.com/2026/12/28/warga-ketar-ketir-tiang-listrik-ambruk-di-jalan-karanganyar-kobar/",
+      city: ["Kotawaringin Barat", "Pangkalan Bun"] },
+    { id: "mjk-1229", d: "2026-12-29", t: "29 Dec", p: [35], h: 6, k: "terencana",
+      why: "Planned work by PLN UP3 Mojokerto, scheduled 09:00–15:00 WIB: transformer replacement in Trowulan; part of Wates (Magersari) scheduled for the same hours", src: "kabarterdepan.com",
+      url: "https://kabarterdepan.com/pemadaman-listrik-mojokerto-29-desember-2026/",
+      city: ["Mojokerto", "Trowulan", "Magersari"] }
   ],
   // Household tariffs Rp/kWh, Q4 2026 (unchanged all 2026)
   tarif: [
