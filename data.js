@@ -1,6 +1,6 @@
 // Power Go Indonesia — shared data (homepage + track). Every number has a source.
 window.PG = {
-  asof: "2026-12-29",
+  asof: "2026-12-30",
   big: { cust: "96,2", custU: "jt", sales: "317,69", coal: 68, ren: 14.4 },
   // Outage incidents recorded from public reports (2026). p = province codes (BPS).
   inc: [
@@ -108,7 +108,19 @@ window.PG = {
     { id: "mjk-1229", d: "2026-12-29", t: "29 Dec", p: [35], h: 6, k: "terencana",
       why: "Planned work by PLN UP3 Mojokerto, scheduled 09:00–15:00 WIB: transformer replacement in Trowulan; part of Wates (Magersari) scheduled for the same hours", src: "kabarterdepan.com",
       url: "https://kabarterdepan.com/pemadaman-listrik-mojokerto-29-desember-2026/",
-      city: ["Mojokerto", "Trowulan", "Magersari"] }
+      city: ["Mojokerto", "Trowulan", "Magersari"] },
+    { id: "jyw-1222", d: "2026-12-26", t: "22–26 Dec", p: [91], h: null, k: "gangguan",
+      why: "Bpiri and Koragi districts (Jayawijaya, Papua Highlands): a resident says no power for 5 days, through Christmas; the report gives no cause and no PLN statement", src: "cenderawasihpos.jawapos.com",
+      url: "https://cenderawasihpos.jawapos.com/berita-utama/29/12/2026/gangguan-listrik-dua-distrik-rayakan-natal-gelap-gelapan/",
+      city: ["Jayawijaya", "Bpiri", "Koragi"] },
+    { id: "jmb-1229", d: "2026-12-29", t: "29 Dec", p: [35], h: null, k: "gangguan",
+      why: "Heavy rain: a tree brought down a power pole in Wonosalam, Jombang, before sunset; still dark at 20:00 WIB per a resident, with no crew on site yet; dozens to hundreds of homes", src: "kabarjombang.com",
+      url: "https://kabarjombang.com/peristiwa/tiang-listrik-di-wonosalam-jombang-roboh-jalur-ke-mojokerto-lumpuh-desa-gelap-gulita/",
+      city: ["Jombang", "Wonosalam"] },
+    { id: "tnb-1229", d: "2026-12-29", t: "Dec", p: [63], h: null, k: "ulang",
+      why: "Tanah Bumbu: a provincial lawmaker says outages and low voltage have been frequent in recent months and disrupt public offices in Batulicin; cause not stated", src: "kalsel.antaranews.com",
+      url: "https://kalsel.antaranews.com/berita/551879/pln-diharapkan-atasi-gangguan-listrik",
+      city: ["Tanah Bumbu", "Batulicin"] }
   ],
   // Household tariffs Rp/kWh, Q4 2026 (unchanged all 2026)
   tarif: [
