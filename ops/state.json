@@ -923,7 +923,7 @@
    "v": "DmEYo59_XdQ",
    "t": "Event Departure",
    "style": "YouTube 音樂庫授權",
-   "note": "停在約 9.3 秒；第一次加完開頭約 0.45 秒沒聲音，處理完要補"
+   "note": "停在約 9.3 秒；開頭約 0.45 秒空白剪掉後重加，重開編輯器看過波形，約 0.1 秒起有聲音"
   }
  ],
  "metrics": {
@@ -1257,7 +1257,7 @@
   },
   "2026-12-30": {
    "ok": true,
-   "why": "今天 12:00 那支已排定；明天 12:00 已排 DmEYo59_XdQ；停電事件＋3",
+   "why": "今天那支 12:00 已公開（12:01 看過）；明天 12:00 已排 DmEYo59_XdQ；停電事件＋3",
    "note": "A 類本週還沒寫新文章（沒有新事實）"
   }
  },
@@ -1446,7 +1446,8 @@
     "data.js +3 事件（jyw-1222 Jayawijaya 停 5 天、jmb-1229 Jombang 倒桿、tnb-1229 Tanah Bumbu 常停電）",
     "facts.js 重跑（30 事件）",
     "stations.js 賠償查核日 12/30",
-    "Shorts DmEYo59_XdQ"
+    "Shorts DmEYo59_XdQ",
+    "IndexNow 送首頁"
    ],
    "stuck": [
     "Search Console 這一趟未檢查",
