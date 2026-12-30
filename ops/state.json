@@ -89,19 +89,19 @@
    "method": "Borda；4 與 5 同分，5 等 2027 Q1 電價公布（約 12/31）後寫較有新聞點"
   },
   "today": {
-   "d": "2026-12-29",
+   "d": "2026-12-30",
    "written": [],
    "skipped": [
     {
-     "zh": "計畫停電賠不賠",
-     "why": "賠償頁已寫「計畫維護免賠、要 24 小時前通知」，沒有新的原創觀點"
+     "zh": "2027 Q1 電價",
+     "why": "到 12/30 中午還沒公布"
     },
     {
-     "zh": "2027 Q1 電價",
-     "why": "到 12/29 還沒公布，等公布再寫"
+     "zh": "Kaltim 賠償續篇",
+     "why": "沒有新的金額或發放日"
     }
    ],
-   "why": "沒有夠強的新事實，三家辯論沒做；只更新賠償頁現況"
+   "why": "沒有新的官方事實，三家辯論沒做；只加停電事件"
   },
   "week": {
    "w": "2026-12-28~2027-01-03",
@@ -775,6 +775,48 @@
     "music_stop": "停在約 9.3 秒（揭曉 9.7 秒）"
    },
    "music": "If I Had a Chicken（YouTube 音樂庫，免註明）"
+  },
+  {
+   "d": "2026-12-30",
+   "id": "DmEYo59_XdQ",
+   "topic": "12 月停電地圖：至少 16 省停電，真的缺電嗎",
+   "title": "16+ of 38 provinces lost power in December: is Indonesia short of electricity? #Indonesia #shorts",
+   "publish": "2026-12-31 12:00",
+   "style_note": "5 件事；照 12/29 檢討：停問 PLN 要不要賠，換回停電地圖，第 0 秒放地圖，標題寫幾個省",
+   "lang": "en",
+   "s5": true,
+   "hero": {
+    "name": "黃色閃電",
+    "file": "hero/char/powergoid.js（項目總機盤）"
+   },
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "還沒公開，沒有留言可回"
+     }
+    ]
+   },
+   "uploader": "as70361（Chrome）",
+   "five": {
+    "hero": true,
+    "a1": "全國夠：12/25 能供 51.5 GW、尖峰 44.5 GW，多 7 GW",
+    "a2": "地圖上只有東、北、南加里曼丹 3 省是電不夠，沒有電纜接到爪哇；其他 13 省多是在地故障和施工",
+    "end": 3.2,
+    "hook": "AT LEAST 16 PROVINCES LOST POWER / PLN: we have 7 GW TO SPARE?!",
+    "music_stop": "停在約 9.3 秒（揭曉 9.7 秒）"
+   },
+   "music": "Event Departure（YouTube 音樂庫，免註明）"
   }
  ],
  "music_used": [
@@ -875,6 +917,13 @@
    "t": "If I Had a Chicken",
    "style": "YouTube 音樂庫授權",
    "note": "停在約 9.3 秒，開頭空白剪掉；重開編輯器看過波形，0 秒就有聲音"
+  },
+  {
+   "d": "2026-12-31",
+   "v": "DmEYo59_XdQ",
+   "t": "Event Departure",
+   "style": "YouTube 音樂庫授權",
+   "note": "停在約 9.3 秒；第一次加完開頭約 0.45 秒沒聲音，處理完要補"
   }
  ],
  "metrics": {
@@ -967,7 +1016,8 @@
    "2026-12-24": 1,
    "2026-12-26": 1,
    "2026-12-27": 2,
-   "2026-12-29": 2
+   "2026-12-29": 2,
+   "2026-12-30": 2
   },
   "2026-12-24": {
    "site": {
@@ -1111,6 +1161,22 @@
     ],
     "news": "今天沒有新的大停電報導；2027 Q1 電價查到的報導只到 12/19，寫尚未公布"
    }
+  },
+  "2026-12-30": {
+   "asof": "2026-12-30 11:40",
+   "yt_subs": 2,
+   "yt_comments": 0,
+   "yt_views": {
+    "wD1V1yXY4lU": 15,
+    "jfxl3PT3UkQ": 67,
+    "F-o_mX4HOfM": 95,
+    "FM3x8aUB4kc": 501,
+    "ZQObiKSn3Ew": 17,
+    "Gt4RRkr6stY": 39,
+    "8RgBI-qx3ZI": 68
+   },
+   "gsc": "本趟未檢查",
+   "site": null
   }
  },
  "queue": [
@@ -1188,6 +1254,11 @@
    "ok": true,
    "why": "今天那支已公開（12:01 看過）；明天 12:00 已排 HYnhMIO5yb0；停電事件＋2；賠償頁現況更新",
    "note": "A 類本週還沒寫新文章（沒有新事實）；15:35 補漏：影片數字重讀，沒有新事件"
+  },
+  "2026-12-30": {
+   "ok": true,
+   "why": "今天 12:00 那支已排定；明天 12:00 已排 DmEYo59_XdQ；停電事件＋3",
+   "note": "A 類本週還沒寫新文章（沒有新事實）"
   }
  },
  "log": [
@@ -1368,6 +1439,25 @@
     "Kaltim 賠償（1 月中）"
    ],
    "fix": "jfxl3PT3UkQ 約 19 小時 66 次，還早不下判斷；照檢討：標題只留一個數字（6 小時）、不放盾幣金額；換成當天停電的地點（東爪哇 Mojokerto）"
+  },
+  {
+   "d": "2026-12-30",
+   "done": [
+    "data.js +3 事件（jyw-1222 Jayawijaya 停 5 天、jmb-1229 Jombang 倒桿、tnb-1229 Tanah Bumbu 常停電）",
+    "facts.js 重跑（30 事件）",
+    "stations.js 賠償查核日 12/30",
+    "Shorts DmEYo59_XdQ"
+   ],
+   "stuck": [
+    "Search Console 這一趟未檢查",
+    "Merauke 12/8 分段停電那篇讀不到，沒收進地圖"
+   ],
+   "next": [
+    "2027 Q1 電價（約 12/31）公布就更新 who-pays 頁",
+    "追 Jayawijaya、Atuka 有沒有復電",
+    "Kaltim 賠償（1 月中）"
+   ],
+   "fix": "「PLN 要不要賠」連四支一支比一支低（501、95、67、15），今天換回停電地圖＋幾個省，看 24 小時能不能回到 164 以上"
   }
  ],
  "seo_edits": [
