@@ -1,6 +1,6 @@
 // Power Go Indonesia — shared data (homepage + track). Every number has a source.
 window.PG = {
-  asof: "2026-12-30",
+  asof: "2026-12-31",
   big: { cust: "96,2", custU: "jt", sales: "317,69", coal: 68, ren: 14.4 },
   // Outage incidents recorded from public reports (2026). p = province codes (BPS).
   inc: [
@@ -114,13 +114,21 @@ window.PG = {
       url: "https://cenderawasihpos.jawapos.com/berita-utama/29/12/2026/gangguan-listrik-dua-distrik-rayakan-natal-gelap-gelapan/",
       city: ["Jayawijaya", "Bpiri", "Koragi"] },
     { id: "jmb-1229", d: "2026-12-29", t: "29 Dec", p: [35], h: null, k: "gangguan",
-      why: "Heavy rain: a tree brought down a power pole in Wonosalam, Jombang, before sunset; still dark at 20:00 WIB per a resident, with no crew on site yet; dozens to hundreds of homes", src: "kabarjombang.com",
-      url: "https://kabarjombang.com/peristiwa/tiang-listrik-di-wonosalam-jombang-roboh-jalur-ke-mojokerto-lumpuh-desa-gelap-gulita/",
+      why: "Heavy rain: a tree brought down a power pole in Wonosalam, Jombang, before sunset; still dark at 20:00 WIB per a resident. PLN: parts of Wonosalam and Carangwulung went off at about 17:15 WIB, repaired the same night", src: "kabarjombang.com",
+      url: "https://kabarjombang.com/peristiwa/tiang-listrik-melintang-di-jalan-wonosalam-jombang-kelar-dibereskan-lalu-lintas-aman/",
       city: ["Jombang", "Wonosalam"] },
     { id: "tnb-1229", d: "2026-12-29", t: "Dec", p: [63], h: null, k: "ulang",
       why: "Tanah Bumbu: a provincial lawmaker says outages and low voltage have been frequent in recent months and disrupt public offices in Batulicin; cause not stated", src: "kalsel.antaranews.com",
       url: "https://kalsel.antaranews.com/berita/551879/pln-diharapkan-atasi-gangguan-listrik",
-      city: ["Tanah Bumbu", "Batulicin"] }
+      city: ["Tanah Bumbu", "Batulicin"] },
+    { id: "lgg-1217", d: "2026-12-31", t: "17–31 Dec", p: [21], h: null, k: "bergilir",
+      why: "Lingga Island: PLN schedule of five 3-hour slots a day, 09:00–24:00 WIB, rotating between three groups of areas, while engines at the Musai diesel plant are repaired; whether it ended on 31 Dec is not reported yet", src: "batamnews.co.id",
+      url: "https://www.batamnews.co.id/berita-132470-pln-rilis-jadwal-pemadaman-listrik-hingga-akhir-tahun-di-lingga-ada-lima-sesi-dalam-sehari.html",
+      city: ["Lingga", "Daik"] },
+    { id: "sgh-1229", d: "2026-12-29", t: "29 Dec", p: [71], h: null, k: "gangguan",
+      why: "Kolongan Beha Baru, Tahuna (Sangihe Islands): power out in the evening; residents say outages come at irregular times. PLN ULP Petta: a fault at the power plant; duration not reported", src: "rri.co.id",
+      url: "https://rri.co.id/tahuna/daerah-3t/3019203/pln-sebut-gangguan-pembangkit-penyebab-listrik-padam-di-kolongan",
+      city: ["Kepulauan Sangihe", "Tahuna"] }
   ],
   // Household tariffs Rp/kWh, Q4 2026 (unchanged all 2026)
   tarif: [
