@@ -89,19 +89,23 @@
    "method": "Borda；4 與 5 同分，5 等 2027 Q1 電價公布（約 12/31）後寫較有新聞點"
   },
   "today": {
-   "d": "2026-12-30",
+   "d": "2027-01-01",
    "written": [],
    "skipped": [
     {
      "zh": "2027 Q1 電價",
-     "why": "到 12/30 中午還沒公布"
+     "why": "1/1 的報導（Metro TV、Katadata）仍寫還沒公布，暫用 Q4 2026 費率"
     },
     {
      "zh": "Kaltim 賠償續篇",
      "why": "沒有新的金額或發放日"
+    },
+    {
+     "zh": "輸電線進度、用煤 US$70",
+     "why": "本趟沒查到新的官方數字"
     }
    ],
-   "why": "沒有新的官方事實，三家辯論沒做；只加停電事件"
+   "why": "沒有新的官方事實，不寫新文章、不做三家辯論；只更新停電事件與電價、賠償查核日"
   },
   "week": {
    "w": "2026-12-28~2027-01-03",
@@ -817,6 +821,90 @@
     "music_stop": "停在約 9.3 秒（揭曉 9.7 秒）"
    },
    "music": "Event Departure（YouTube 音樂庫，免註明）"
+  },
+  {
+   "d": "2026-12-31",
+   "id": "AxZSBfOzkH8",
+   "topic": "Lingga 島：排定停電到跨年，每天 5 個時段",
+   "title": "This island had 5 blackout slots a day until New Year's Eve. Why? #Indonesia #blackout #shorts",
+   "publish": "2027-01-01 12:00",
+   "style_note": "5 件事；第 0 秒留地圖，但從『幾個省』改成只圈一座島",
+   "lang": "en",
+   "s5": true,
+   "hero": {
+    "name": "黃色閃電",
+    "file": "hero/char/powergoid.js（項目總機盤）"
+   },
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "還沒公開，沒有留言可回"
+     }
+    ]
+   },
+   "uploader": "as70361（Chrome）",
+   "five": {
+    "hero": true,
+    "a1": "柴油電廠 4 部機組出問題：3 部嚴重損壞、1 部降載",
+    "a2": "接海底電纜向隔壁島借電，結果隔壁島居民說傍晚也常停電",
+    "end": 3.2,
+    "hook": "NEW YEAR POWER \"IS SAFE\" says PLN / THIS ISLAND: 5 BLACKOUT SLOTS A DAY?!",
+    "music_stop": "停在 9.3 秒（揭曉 9.7 秒）"
+   },
+   "music": "Statement（YouTube 音樂庫，免註明）"
+  },
+  {
+   "d": "2027-01-01",
+   "id": "jS1QGjCk9rs",
+   "topic": "養雞戶把 1,500 隻死雞載到電力公司",
+   "title": "Farmers dumped 1,500 dead chickens at the power office. Why? #Indonesia #blackout #shorts",
+   "publish": "2027-01-02 12:00",
+   "style_note": "5 件事；第 0 秒從地圖換成一眼看得到的怪事",
+   "lang": "en",
+   "s5": true,
+   "hero": {
+    "name": "黃色閃電",
+    "file": "hero/char/powergoid.js（項目總機盤）"
+   },
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "還沒公開，沒有留言可回"
+     }
+    ]
+   },
+   "uploader": "as70361（Chrome）",
+   "five": {
+    "hero": true,
+    "a1": "輪流停電讓雞舍風扇停掉，雞熱死",
+    "a2": "有一家有備用發電機，但也壞了：約 8,000 隻死了 5,000 多隻",
+    "end": 3.1,
+    "hook": "1,500 DEAD CHICKENS / AT THE POWER OFFICE?!",
+    "music_stop": "停在約 9.3 秒（揭曉 9.7 秒）"
+   },
+   "music": "Payday（2:12 那首，YouTube 音樂庫）"
   }
  ],
  "music_used": [
@@ -924,6 +1012,20 @@
    "t": "Event Departure",
    "style": "YouTube 音樂庫授權",
    "note": "停在約 9.3 秒；開頭約 0.45 秒空白剪掉後重加，重開編輯器看過波形，約 0.1 秒起有聲音"
+  },
+  {
+   "d": "2027-01-01",
+   "v": "AxZSBfOzkH8",
+   "t": "Statement",
+   "style": "YouTube 音樂庫授權",
+   "note": "停在 9.3 秒；重開編輯器看過波形，0 秒起有聲音；本頻道上次用是 12/22"
+  },
+  {
+   "d": "2027-01-02",
+   "v": "jS1QGjCk9rs",
+   "t": "Payday",
+   "style": "YouTube 音樂庫授權",
+   "note": "2:12 那首；開頭約 1.9 秒空白剪掉，停在約 9.3 秒；本頻道上次用是 12/23"
   }
  ],
  "metrics": {
@@ -1177,6 +1279,55 @@
    },
    "gsc": "本趟未檢查",
    "site": null
+  },
+  "2026-12-31": {
+   "asof": "2026-12-31 11:41",
+   "yt_subs": 2,
+   "yt_comments": 0,
+   "yt_views": {
+    "HYnhMIO5yb0": 4,
+    "wD1V1yXY4lU": 17,
+    "jfxl3PT3UkQ": 67,
+    "F-o_mX4HOfM": 98,
+    "FM3x8aUB4kc": 501,
+    "ZQObiKSn3Ew": 18,
+    "Gt4RRkr6stY": 40
+   },
+   "gsc": "本趟未檢查",
+   "site": null
+  },
+  "2027-01-01": {
+   "asof": "2027-01-01 11:40",
+   "yt_subs": 2,
+   "yt_comments": 0,
+   "yt_views": {
+    "DmEYo59_XdQ": 20,
+    "HYnhMIO5yb0": 8,
+    "wD1V1yXY4lU": 20,
+    "jfxl3PT3UkQ": 68,
+    "F-o_mX4HOfM": 100,
+    "FM3x8aUB4kc": 502
+   },
+   "yt_source": {
+    "DmEYo59_XdQ": {
+     "shorts_feed": 90.0,
+     "search": 10.0
+    },
+    "HYnhMIO5yb0": {
+     "shorts_feed": 37.5,
+     "search": 62.5
+    },
+    "wD1V1yXY4lU": {
+     "shorts_feed": 65.0,
+     "search": 35.0
+    },
+    "FM3x8aUB4kc": {
+     "shorts_feed": 96.4,
+     "search": 3.6
+    }
+   },
+   "gsc": "本趟未檢查",
+   "site": null
   }
  },
  "queue": [
@@ -1259,6 +1410,16 @@
    "ok": true,
    "why": "今天那支 12:00 已公開（12:01 看過）；明天 12:00 已排 DmEYo59_XdQ；停電事件＋3",
    "note": "A 類本週還沒寫新文章（沒有新事實）"
+  },
+  "2026-12-31": {
+   "ok": true,
+   "why": "今天那支 DmEYo59_XdQ 排 12:00，電腦 12:01 斷線沒看到有沒有公開；明天 12:00 已排 AxZSBfOzkH8；停電事件＋2；村落文章補新事實",
+   "note": "A 類本週還沒寫新文章（沒有新事實）"
+  },
+  "2027-01-01": {
+   "ok": true,
+   "why": "今天 12:00 那支 AxZSBfOzkH8 昨天已排；明天 12:00 已排 jS1QGjCk9rs；停電事件＋1；電價與賠償查核日更新",
+   "note": "A 類本週沒寫新文章（沒有新的官方事實）"
   }
  },
  "log": [
@@ -1459,6 +1620,49 @@
     "Kaltim 賠償（1 月中）"
    ],
    "fix": "「PLN 要不要賠」連四支一支比一支低（501、95、67、15），今天換回停電地圖＋幾個省，看 24 小時能不能回到 164 以上"
+  },
+  {
+   "d": "2026-12-31",
+   "done": [
+    "data.js +2 事件（lgg-1217 Lingga 島每天 5 時段、sgh-1229 Sangihe 電廠故障），jmb-1229 改成當晚已修好",
+    "facts.js 重跑（32 事件）",
+    "未通電村落文章與第 6 站補 5,758 村",
+    "stations.js：電價與賠償查核日 12/31",
+    "Shorts AxZSBfOzkH8"
+   ],
+   "stuck": [
+    "Search Console 這一趟未檢查",
+    "RRI、Metrobatam、鄉村部報導的內文打不開，只讀到搜尋結果摘錄",
+    "12:01 起電腦斷線：今天那支有沒有公開、改過的頁有沒有上線，都還沒親眼看到"
+   ],
+   "next": [
+    "Lingga 島 12/31 後有沒有真的停止輪停",
+    "2027 Q1 電價公布就更新 who-pays 頁",
+    "影片題目：5,758 村，跟 2025 年 5 月同一個數字",
+    "Kaltim 賠償（1 月中）"
+   ],
+   "fix": "照 12/30 檢討留停電地圖；只改一件：從『16 個省』改成地圖上只圈一座島，看單一地點的怪事有沒有比省數好"
+  },
+  {
+   "d": "2027-01-01",
+   "done": [
+    "data.js +1 事件（bjn-1231 Bojonegoro 竹子打到電桿），jmb-1229 補上復電時間",
+    "facts.js 重跑（33 事件）",
+    "stations.js：電價與賠償查核日 1/1",
+    "Shorts jS1QGjCk9rs",
+    "進 Studio 看最近 3 支的流量來源與設定",
+    "補上 12/31 因斷線沒上傳的狀態檔"
+   ],
+   "stuck": [
+    "Search Console 這一趟未檢查",
+    "Lingga 島 12/31 後有沒有停止輪停，沒查到報導"
+   ],
+   "next": [
+    "2027 Q1 電價公布就更新 who-pays 頁",
+    "Lingga 島後續",
+    "Kaltim 賠償（1 月中）"
+   ],
+   "fix": "查過設定：最近 3 支都不是設定錯（DmEYo59_XdQ 非兒童專屬、公開），是 Shorts 推薦只給十幾次就停（90% 來自推薦但只有 20 次；好的那支 96.4%、502 次）。題目換成一眼看得到的怪事（死雞堆在電力公司門口），不放地圖、不問賠償"
   }
  ],
  "seo_edits": [
@@ -1497,6 +1701,18 @@
     "note": "SEO 官方資料試算表 12/28：未收錄"
    },
    "due": "2027-01-12"
+  },
+  {
+   "d": "2026-12-31",
+   "url": "https://power-go-id.github.io/a/indonesia-villages-without-electricity-2026.html",
+   "w": "只更新事實：鄉村部 12/30 說 5,758 村沒電，和能源部長 2025 年 5 月說的數字一樣；加 2 個來源；標題不動",
+   "b": {
+    "impr": null,
+    "clicks": null,
+    "pos": null,
+    "note": "本趟未讀"
+   },
+   "due": "2027-01-14"
   }
  ]
 }
