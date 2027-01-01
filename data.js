@@ -1,6 +1,6 @@
 // Power Go Indonesia — shared data (homepage + track). Every number has a source.
 window.PG = {
-  asof: "2026-12-31",
+  asof: "2027-01-01",
   big: { cust: "96,2", custU: "jt", sales: "317,69", coal: 68, ren: 14.4 },
   // Outage incidents recorded from public reports (2026). p = province codes (BPS).
   inc: [
@@ -114,7 +114,7 @@ window.PG = {
       url: "https://cenderawasihpos.jawapos.com/berita-utama/29/12/2026/gangguan-listrik-dua-distrik-rayakan-natal-gelap-gelapan/",
       city: ["Jayawijaya", "Bpiri", "Koragi"] },
     { id: "jmb-1229", d: "2026-12-29", t: "29 Dec", p: [35], h: null, k: "gangguan",
-      why: "Heavy rain: a tree brought down a power pole in Wonosalam, Jombang, before sunset; still dark at 20:00 WIB per a resident. PLN: parts of Wonosalam and Carangwulung went off at about 17:15 WIB, repaired the same night", src: "kabarjombang.com",
+      why: "Heavy rain: a tree brought down a power pole in Wonosalam, Jombang, before sunset; still dark at 20:00 WIB per a resident. PLN: parts of Wonosalam and Carangwulung went off at about 17:15 WIB, repaired the same night; in one hamlet a resident says power came back at about 02:20 WIB on 30 Dec", src: "kabarjombang.com",
       url: "https://kabarjombang.com/peristiwa/tiang-listrik-melintang-di-jalan-wonosalam-jombang-kelar-dibereskan-lalu-lintas-aman/",
       city: ["Jombang", "Wonosalam"] },
     { id: "tnb-1229", d: "2026-12-29", t: "Dec", p: [63], h: null, k: "ulang",
@@ -128,7 +128,11 @@ window.PG = {
     { id: "sgh-1229", d: "2026-12-29", t: "29 Dec", p: [71], h: null, k: "gangguan",
       why: "Kolongan Beha Baru, Tahuna (Sangihe Islands): power out in the evening; residents say outages come at irregular times. PLN ULP Petta: a fault at the power plant; duration not reported", src: "rri.co.id",
       url: "https://rri.co.id/tahuna/daerah-3t/3019203/pln-sebut-gangguan-pembangkit-penyebab-listrik-padam-di-kolongan",
-      city: ["Kepulauan Sangihe", "Tahuna"] }
+      city: ["Kepulauan Sangihe", "Tahuna"] },
+    { id: "bjn-1231", d: "2026-12-31", t: "31 Dec", p: [35], h: null, k: "gangguan",
+      why: "Margomulyo, Balen (Bojonegoro): a residents' block lost power in light rain; PLN ULP Sumberrejo says a bamboo stalk hit a power pole. Repaired and back on; duration not reported", src: "suaradesa.co",
+      url: "https://suaradesa.co/bojonegoro/hujan-picu-gangguan-listrik-di-margomulyo-balen-tiang-tertimpa-bambu/",
+      city: ["Bojonegoro", "Balen"] }
   ],
   // Household tariffs Rp/kWh, Q4 2026 (unchanged all 2026)
   tarif: [
