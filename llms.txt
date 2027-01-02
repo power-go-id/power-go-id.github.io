@@ -3,8 +3,8 @@
 - [Outage map + bill calculator](https://power-go-id.github.io/)
 - [Tracker 1 Energy: coal mined 790 Mt, domestic quota 32%, US$70/t cap](https://power-go-id.github.io/track.html#s1-1)
 - [Tracker 2 Generation: 68% coal, RUPTL 2025–2034 adds 69.5 GW](https://power-go-id.github.io/track.html#s2-1)
-- [Tracker 3 Grid: island grids, 47,758 kms planned, 37% built in 2025](https://power-go-id.github.io/track.html#s3-1)
-- [Tracker 4 Outages: 2026 log, SAIFI/SAIDI, compensation rules](https://power-go-id.github.io/track.html#s4-1)
+- [Tracker 3 Grid: island grids, 47,758 kms planned, about 25% of the 2025–26 schedule built](https://power-go-id.github.io/track.html#s3-1)
+- [Tracker 4 Outages: log since May 2026, SAIFI/SAIDI, compensation rules](https://power-go-id.github.io/track.html#s4-1)
 - [Tracker 5 Bill & use: household tariffs 2026, 317.69 TWh, data centers](https://power-go-id.github.io/track.html#s5-1)
 - [Tracker 6 Unlit villages: 99.85% households, about 7,000 of 10,068 listed locations still without power](https://power-go-id.github.io/track.html#s6-1)
 - [PLN blackout compensation calculator: after 41 hours in a month it stops growing](https://power-go-id.github.io/a/pln-blackout-compensation.html)
@@ -12,6 +12,7 @@
 - [Are rolling blackouts in Kalimantan over? Region-by-region status and days since the last rotation vs the 14-day July calm](https://power-go-id.github.io/a/are-kalimantan-rolling-blackouts-over.html)
 - [Which Indonesian villages still have no electricity in 2026? About 7,000 of 10,068 listed locations left; map by region and pace calculator to 2029](https://power-go-id.github.io/a/indonesia-villages-without-electricity-2026.html)
 - [Where in Indonesia does the power go out most? 23 PLN regions ranked by 2025 SAIDI/SAIFI; Aceh 212 h per customer, 43.5% of national outage hours](https://power-go-id.github.io/a/where-does-power-go-out-most-indonesia.html)
+- [Why are Indonesia's new power lines behind schedule? About 25% of the 2025–26 RUPTL schedule gets built; two official counts disagree on each year but differ by 38 circuit-km in total; pace tool to 2034](https://power-go-id.github.io/a/indonesia-power-lines-behind-schedule.html)
 - [Who pays for Indonesia's 2026 electricity price freeze? The state budget: Rp245.58 trillion; 59% (Rp144.75 T) is compensation for non-subsidized users, 41% (Rp100.83 T) subsidy](https://power-go-id.github.io/a/who-pays-indonesia-electricity-tariff-freeze-2026.html)
 
 - [Bin Chang](https://power-go-id.github.io/author.html): Bin Chang is the editor responsible for Power Go Indonesia: 10 years on factory floors in 5 countries. Who he is, how this site is put together, and how to report an error.

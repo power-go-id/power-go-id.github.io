@@ -171,7 +171,7 @@ svg.i{width:1.1em;height:1.1em;vertical-align:-.18em}
 </main>
 
 <footer class="rows">
-  <div class="row" id="r1"><button aria-expanded="false"><span class="ar">▸</span><span class="k">1</span>Outage log<span class="s">every 2026 event, newest first</span></button><div class="pane" id="log"></div></div>
+  <div class="row" id="r1"><button aria-expanded="false"><span class="ar">▸</span><span class="k">1</span>Outage log<span class="s">every event since May 2026, newest first</span></button><div class="pane" id="log"></div></div>
   <div class="row" id="r2"><button aria-expanded="false"><span class="ar">▸</span><span class="k">2</span>Sources<span class="s">all links on this page</span></button><div class="pane"><h4>Sources</h4><div class="sl" id="sl"></div></div></div>
   <div class="row" id="r3"><button aria-expanded="false"><span class="ar">▸</span><span class="k">3</span>How to read<span class="s">colours and limits</span></button><div class="pane"><h4>How to read this page</h4><p><b style="color:#e8112d">Red</b> = behind target or a risk · <b style="color:#1f9d55">Green</b> = on track · <b>Black</b> = a fixed rule · grey = context.</p><p>Every number links its public source, checked on the date shown. Outages come from news reports and PLN notices; small local faults are missed. The map uses the 34 older provinces (6 Papua provinces merged).</p><p>Your NO POWER! taps on the home page are kept only on your own device. Data as of <span id="asof"></span>. Not an official PLN site.</p></div></div>
 </footer>
@@ -191,8 +191,8 @@ const NEW=D.inc.map((e,i)=>[e,i]).sort((x,y)=>(y[0].d>x[0].d)-(y[0].d<x[0].d)||y
 const kal=NEW.filter(e=>e.k==='bergilir'&&e.p.some(p=>p>=61&&p<=65));
 const st4=S[3];st4.key=String(D.inc.length);
 st4.subs[0].cards=[
- {b:'info',bt:'2026',t:'Outages logged',big:String(D.inc.length),u:'events',p:'Large or repeated outages in public reports this year.',d:{q:'Open row 1 at the bottom for the full list.',log:NEW,src:[]}},
- {b:'late',bt:'Hit',t:'Provinces hit',big:String(prov.size),u:'/ 38',p:[...prov].map(p=>NM[p]||p).join(' · '),d:{q:'Provinces with at least one logged outage in 2026.',tl:[],k:[],src:[]}},
+ {b:'info',bt:'Since May',t:'Outages logged',big:String(D.inc.length),u:'events',p:'Large or repeated outages in public reports since May 2026.',d:{q:'Open row 1 at the bottom for the full list.',log:NEW,src:[]}},
+ {b:'late',bt:'Hit',t:'Provinces hit',big:String(prov.size),u:'/ 38',p:[...prov].map(p=>NM[p]||p).join(' · '),d:{q:'Provinces with at least one logged outage since May 2026.',tl:[],k:[],src:[]}},
  {b:'late',bt:'Watch',t:'Kalimantan rotations',big:'16 Dec',u:'PLN: none since',p:'Rolling cuts since June. News still reported cuts on 17–18 Dec.',d:{q:'Kalimantan grid deficit while plants are repaired.',log:kal,src:[],a:['Are they over? Region map →','a/are-kalimantan-rolling-blackouts-over.html']}}];
 const mt=Math.max(...D.tarif.map(t=>t.r));
 S[4].subs[0].cards=D.tarif.map(t=>({b:/subsid/.test(t.g)?'info':(t.va==='1.300'?'rev':'info'),bt:/subsid/.test(t.g)?'Subsidized':t.g,t:t.va+' VA',big:t.r.toLocaleString('en-US',{minimumFractionDigits:t.r%1?2:0}),u:'Rp/kWh',p:'Same rate Q1–Q4 2026.',d:{q:'Rp100,000 buys '+(100000/t.r).toFixed(1)+' kWh at this rate.',tl:[],k:[[(100000/t.r).toFixed(1),'kWh per Rp100k']],src:[[D.tarifSrc.src,D.tarifSrc.url]],a:['Bill calculator →','index.html#calc']}}));
@@ -236,7 +236,7 @@ function go(s,u,c=0){cur=[s,u];sel=c;history.replaceState(null,'','#s'+(s+1)+'-'
 $('cards').addEventListener('click',e=>{const b=e.target.closest('.card');if(!b)return;sel=+b.dataset.c;$('cards').querySelectorAll('.card').forEach((x,i)=>x.classList.toggle('on',i===sel));history.replaceState(null,'','#s'+(cur[0]+1)+'-'+(cur[1]+1)+(sel?'-c'+(sel+1):''));det()});
 function rowOpen(r){document.querySelectorAll('.row').forEach(x=>{const o=x===r&&!x.classList.contains('open');x.classList.toggle('open',o);x.querySelector('button').setAttribute('aria-expanded',o);x.querySelector('.ar').textContent=o?'▾':'▸'})}
 document.querySelectorAll('.row>button').forEach(b=>b.onclick=()=>rowOpen(b.parentElement));
-$('log').innerHTML='<h4>Outage log 2026 · newest first</h4>'+evs(NEW);
+$('log').innerHTML='<h4>Outage log since May 2026 · newest first</h4>'+evs(NEW);
 const seen=new Set(),all=[];S.forEach(s=>s.subs.forEach(u=>u.cards.forEach(c=>(c.d&&c.d.src||[]).forEach(x=>{if(!seen.has(x[1])){seen.add(x[1]);all.push([x[0],x[1],s.t])}}))));D.src.forEach(x=>{if(!seen.has(x.u)){seen.add(x.u);all.push([x.s,x.u,x.k])}});
 $('sl').innerHTML=all.map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener"><span>${esc(x[2])}</span><b>${esc(x[0])} ↗</b></a>`).join('');
 $('asof').textContent=D.asof;

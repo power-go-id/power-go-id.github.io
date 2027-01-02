@@ -1,6 +1,6 @@
 // Power Go Indonesia — shared data (homepage + track). Every number has a source.
 window.PG = {
-  asof: "2027-01-01",
+  asof: "2027-01-02",
   big: { cust: "96,2", custU: "jt", sales: "317,69", coal: 68, ren: 14.4 },
   // Outage incidents recorded from public reports (2026). p = province codes (BPS).
   inc: [
@@ -132,7 +132,15 @@ window.PG = {
     { id: "bjn-1231", d: "2026-12-31", t: "31 Dec", p: [35], h: null, k: "gangguan",
       why: "Margomulyo, Balen (Bojonegoro): a residents' block lost power in light rain; PLN ULP Sumberrejo says a bamboo stalk hit a power pole. Repaired and back on; duration not reported", src: "suaradesa.co",
       url: "https://suaradesa.co/bojonegoro/hujan-picu-gangguan-listrik-di-margomulyo-balen-tiang-tertimpa-bambu/",
-      city: ["Bojonegoro", "Balen"] }
+      city: ["Bojonegoro", "Balen"] },
+    { id: "ngr-1231", d: "2026-12-31", t: "31 Dec – 1 Jan", p: [11], h: null, k: "gangguan",
+      why: "Kuala Pesisir, Nagan Raya: residents say power kept cutting out on New Year's Eve; no PLN explanation in the report", src: "purnamanews.com",
+      url: "https://www.purnamanews.com/2027/01/02/warga-kuala-pesisir-nagan-raya-resah-terhadap-pln-pasalnya-lampu-hidup-mati/",
+      city: ["Nagan Raya", "Kuala Pesisir"] },
+    { id: "lbr-0101", d: "2027-01-01", t: "1 Jan 2027", p: [12], h: null, k: "gangguan",
+      why: "Kualuh Leidong, Labuhanbatu Utara: residents say the power went off five times on New Year's Day; cause not reported", src: "metro24.co",
+      url: "https://www.metro24.co/sehari-lima-kali-mati-lampu-warga-kualuh-leidong-geram-masyarakat-minta-kepala-ulp-tanjung-balai-dievaluasi-hingga-dicopot/",
+      city: ["Labuhanbatu Utara", "Kualuh Leidong"] }
   ],
   // Household tariffs Rp/kWh, Q4 2026 (unchanged all 2026)
   tarif: [
