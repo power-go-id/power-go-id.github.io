@@ -37,8 +37,10 @@
     "n": 4,
     "zh": "輸電線 2025 只蓋 37%：哪些島的線卡住、跟停電關係",
     "en": "Why Indonesia's new power lines are behind schedule",
-    "st": 3,
-    "type": "new"
+    "st": "done",
+    "type": "new",
+    "url": "https://power-go-id.github.io/a/indonesia-power-lines-behind-schedule.html",
+    "d": "2027-01-02"
    },
    {
     "n": 5,
@@ -89,29 +91,33 @@
    "method": "Borda；4 與 5 同分，5 等 2027 Q1 電價公布（約 12/31）後寫較有新聞點"
   },
   "today": {
-   "d": "2027-01-01",
-   "written": [],
+   "d": "2027-01-02",
+   "written": [
+    "https://power-go-id.github.io/a/indonesia-power-lines-behind-schedule.html"
+   ],
    "skipped": [
     {
      "zh": "2027 Q1 電價",
-     "why": "1/1 的報導（Metro TV、Katadata）仍寫還沒公布，暫用 Q4 2026 費率"
+     "why": "查到的都是媒體寫「沒有變」，沒有 ESDM 正式公告"
     },
     {
      "zh": "Kaltim 賠償續篇",
      "why": "沒有新的金額或發放日"
     },
     {
-     "zh": "輸電線進度、用煤 US$70",
-     "why": "本趟沒查到新的官方數字"
+     "zh": "用煤 US$70（題 5）",
+     "why": "今天已寫 1 篇，留下一次"
     }
    ],
-   "why": "沒有新的官方事實，不寫新文章、不做三家辯論；只更新停電事件與電價、賠償查核日"
+   "why": "DEN 12/30 有新數字，寫題 4"
   },
   "week": {
    "w": "2026-12-28~2027-01-03",
-   "written": 0,
-   "urls": [],
-   "note": "額度 3 篇，等 2027 Q1 電價公布或 Kaltim 賠償核定"
+   "written": 1,
+   "urls": [
+    "https://power-go-id.github.io/a/indonesia-power-lines-behind-schedule.html"
+   ],
+   "note": "額度 3 篇"
   }
  },
  "articles": [
@@ -314,6 +320,55 @@
      ]
     },
     "note": "Grok 第 2 輪回答顯示不完整，只讀到前兩項"
+   }
+  },
+  {
+   "d": "2027-01-02",
+   "url": "https://power-go-id.github.io/a/indonesia-power-lines-behind-schedule.html",
+   "topic": "Why Indonesia's new power lines are behind schedule (two official counts, pace to 2034)",
+   "shorts": [],
+   "impr": null,
+   "clicks": null,
+   "pos": null,
+   "asof": null,
+   "tag": "新",
+   "indexnow": "2027-01-02",
+   "debate": {
+    "d": "2027-01-02",
+    "ais": [
+     "ChatGPT",
+     "Gemini",
+     "Grok"
+    ],
+    "rounds": 3,
+    "idea": "DEN／ESDM 與 PLN 對 2025、2026 各年的輸電線公里數不同（3,241＋935 對 2,317＋推算 1,821），兩年合計卻只差 38 公里，都約是 RUPTL 排程的 25%；附「每年蓋多少、哪一年完工」工具",
+    "killed": [
+     "同一批公里數有兩種目標（102% 對 25%）：三家都說沒人寫過，Claude 查到 IEEFA 2026-10-01 已寫，改成引用它、不當原創",
+     "『進度報告與實際脫節』：沒有證據，不寫"
+    ],
+    "score": {
+     "原創": [
+      8,
+      8,
+      7
+     ],
+     "可查證": [
+      6,
+      6,
+      8
+     ],
+     "有人搜": [
+      8,
+      6,
+      9
+     ],
+     "能追蹤": [
+      9,
+      9,
+      7
+     ]
+    },
+    "note": "順序 ChatGPT、Gemini、Grok。1,821 是我們的減法，文內有標；PLN 是 7 月預估、DEN 是 12 月；原因不明也寫明。DEN 報告原文沒讀到，經 Bloomberg Technoz"
    }
   }
  ],
@@ -1384,6 +1439,20 @@
    },
    "gsc": "本趟未檢查",
    "site": null
+  },
+  "2027-01-02": {
+   "asof": "2027-01-02 11:45",
+   "yt_subs": null,
+   "yt_comments": 0,
+   "yt_views": {
+    "AxZSBfOzkH8": 274,
+    "DmEYo59_XdQ": 28,
+    "HYnhMIO5yb0": 11,
+    "wD1V1yXY4lU": 22,
+    "jfxl3PT3UkQ": 68
+   },
+   "gsc": "本趟未檢查",
+   "site": null
   }
  },
  "queue": [
@@ -1395,7 +1464,8 @@
     "a/indonesia-villages-without-electricity-2026.html",
     "a/pln-blackout-compensation.html",
     "a/kalimantan-rolling-blackouts-end-date.html",
-    "a/are-kalimantan-rolling-blackouts-over.html"
+    "a/are-kalimantan-rolling-blackouts-over.html",
+    "a/indonesia-power-lines-behind-schedule.html"
    ],
    "why": "12/21 配額已滿；12/22、12/23 本趟未做"
   },
@@ -1414,6 +1484,10 @@
   {
    "what": "舊 Shorts 背景音樂逐支檢查（每趟最多補 3 支）",
    "why": "12/22 起各趟未做"
+  },
+  {
+   "what": "影片題目：全國輸電線兩年只蓋 25%，照現在速度要到 2040 年（或 DEN 2027 速度 2054 年）",
+   "why": "接 1/2 新文章；第 0 秒用一眼看得懂的畫面，只放一個數字"
   }
  ],
  "run": {
@@ -1479,8 +1553,8 @@
   },
   "2027-01-02": {
    "ok": true,
-   "why": "補漏（1/1 15:35 那趟，09:12 才啟動）：今天 12:00 jS1QGjCk9rs 確認已排；明天 12:00 已排 kITO03ilaSs",
-   "note": "這一趟沒有查新的停電事件與電價，留給 11:35"
+   "why": "補漏（1/1 15:35 那趟，09:12 才啟動）：今天 12:00 jS1QGjCk9rs 確認已排；明天 12:00 已排 kITO03ilaSs；11:35 趟：文章 1 篇（題 4，三家辯論 3 輪）、停電事件＋2、電價與賠償查核日更新",
+   "note": "11:35 沒有再做片：今天、明天都已排定"
   }
  },
  "log": [
@@ -1729,12 +1803,22 @@
    "d": "2027-01-02",
    "done": [
     "Shorts kITO03ilaSs 上傳、排定",
-    "更新最近 3 支觀看數"
+    "更新最近 3 支觀看數",
+    "文章：新輸電線為什麼落後",
+    "data.js +2 事件（ngr-1231 Nagan Raya、lbr-0101 Labuhanbatu Utara 元旦停 5 次），共 35",
+    "首頁與追蹤頁「2026」改成「since May 2026」",
+    "stations.js：輸電線進度、跨年夜尖峰 45.1 GW",
+    "重開編輯器看過 kITO03ilaSs 波形：0 秒起有聲音、揭曉前無聲"
    ],
-   "stuck": [],
+   "stuck": [
+    "Search Console 未檢查",
+    "metro24 那篇內文打不開，只讀到搜尋結果的標題與摘錄"
+   ],
    "next": [
-    "11:35：停電與電價新事件（2027 Q1 電價）",
-    "重開編輯器看 kITO03ilaSs 的音樂波形"
+    "2027 Q1 電價正式公告",
+    "Kaltim 賠償（1 月中）",
+    "2026 輸電線實際數字（PLN 年報約 3 月）",
+    "死雞那支滿 20 小時看數字"
    ],
    "fix": "只圈一座島那支 21 小時 274 次，前兩支（16 省地圖 28、賠償 10）都低：一個地方、一件怪事比全國地圖好懂；這支照這個方向（一座城、一隻動物）。上傳時發現影片語言是空的，已補成英文"
   }
