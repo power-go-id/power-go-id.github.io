@@ -778,7 +778,9 @@
     "hook": "6 HOURS, NO POWER / PLN pays Rp0?!",
     "music_stop": "停在約 9.3 秒（揭曉 9.7 秒）"
    },
-   "music": "If I Had a Chicken（YouTube 音樂庫，免註明）"
+   "music": "If I Had a Chicken（YouTube 音樂庫，免註明）",
+   "views_now": 10,
+   "views_asof": "2027-01-02 09:37"
   },
   {
    "d": "2026-12-30",
@@ -820,7 +822,9 @@
     "hook": "AT LEAST 16 PROVINCES LOST POWER / PLN: we have 7 GW TO SPARE?!",
     "music_stop": "停在約 9.3 秒（揭曉 9.7 秒）"
    },
-   "music": "Event Departure（YouTube 音樂庫，免註明）"
+   "music": "Event Departure（YouTube 音樂庫，免註明）",
+   "views_now": 28,
+   "views_asof": "2027-01-02 09:37"
   },
   {
    "d": "2026-12-31",
@@ -862,7 +866,9 @@
     "hook": "NEW YEAR POWER \"IS SAFE\" says PLN / THIS ISLAND: 5 BLACKOUT SLOTS A DAY?!",
     "music_stop": "停在 9.3 秒（揭曉 9.7 秒）"
    },
-   "music": "Statement（YouTube 音樂庫，免註明）"
+   "music": "Statement（YouTube 音樂庫，免註明）",
+   "views_now": 274,
+   "views_asof": "2027-01-02 09:37"
   },
   {
    "d": "2027-01-01",
@@ -905,6 +911,49 @@
     "music_stop": "停在約 9.3 秒（揭曉 9.7 秒）"
    },
    "music": "Payday（2:12 那首，YouTube 音樂庫）"
+  },
+  {
+   "d": "2027-01-02",
+   "id": "kITO03ilaSs",
+   "topic": "Batam 10/12 大停電：可能是一隻蝙蝠，隔壁 Bintan 島靠海底電纜也一起黑",
+   "title": "Did one wild animal black out 411,219 homes and businesses in Batam? #Indonesia #blackout #shorts",
+   "publish": "2027-01-03 12:00",
+   "style_note": "5 件事；第 0 秒是看得到的怪事，不放停電地圖、不問賠償",
+   "lang": "en",
+   "s5": true,
+   "hero": {
+    "name": "黃色閃電",
+    "file": "hero/char/powergoid.js（項目總機盤）"
+   },
+   "views_24h": null,
+   "views_7d": null,
+   "check7": {
+    "ok": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "miss": [
+     {
+      "n": 7,
+      "why": "還沒公開，沒有留言可回"
+     }
+    ]
+   },
+   "uploader": "as70361（Chrome）",
+   "five": {
+    "hero": true,
+    "a1": "部長說可能是蝙蝠，也有雷擊；PLN 初步說動物跑進變電所",
+    "a2": "隔壁 Bintan 島也全黑：電靠一條 150 kV 海底電纜從 Batam 來",
+    "end": 3.1,
+    "hook": "ONE WILD ANIMAL? / 411,219 CUSTOMERS DARK!",
+    "music_stop": "停在約 9.3 秒（揭曉 9.7 秒）"
+   },
+   "music": "Snake on the Beach（YouTube 音樂庫）",
+   "src": "Kompas、Suara、Periskop 2026-10；Antara 2026-11"
   }
  ],
  "music_used": [
@@ -1026,6 +1075,13 @@
    "t": "Payday",
    "style": "YouTube 音樂庫授權",
    "note": "2:12 那首；開頭約 1.9 秒空白剪掉，停在約 9.3 秒；本頻道上次用是 12/23"
+  },
+  {
+   "d": "2027-01-03",
+   "v": "kITO03ilaSs",
+   "t": "Snake on the Beach",
+   "style": "YouTube 音樂庫授權",
+   "note": "停在約 9.3 秒；已送出處理，合成後波形還沒看"
   }
  ],
  "metrics": {
@@ -1420,6 +1476,11 @@
    "ok": true,
    "why": "今天 12:00 那支 AxZSBfOzkH8 昨天已排；明天 12:00 已排 jS1QGjCk9rs；停電事件＋1；電價與賠償查核日更新",
    "note": "A 類本週沒寫新文章（沒有新的官方事實）"
+  },
+  "2027-01-02": {
+   "ok": true,
+   "why": "補漏（1/1 15:35 那趟，09:12 才啟動）：今天 12:00 jS1QGjCk9rs 確認已排；明天 12:00 已排 kITO03ilaSs",
+   "note": "這一趟沒有查新的停電事件與電價，留給 11:35"
   }
  },
  "log": [
@@ -1663,6 +1724,19 @@
     "Kaltim 賠償（1 月中）"
    ],
    "fix": "查過設定：最近 3 支都不是設定錯（DmEYo59_XdQ 非兒童專屬、公開），是 Shorts 推薦只給十幾次就停（90% 來自推薦但只有 20 次；好的那支 96.4%、502 次）。題目換成一眼看得到的怪事（死雞堆在電力公司門口），不放地圖、不問賠償"
+  },
+  {
+   "d": "2027-01-02",
+   "done": [
+    "Shorts kITO03ilaSs 上傳、排定",
+    "更新最近 3 支觀看數"
+   ],
+   "stuck": [],
+   "next": [
+    "11:35：停電與電價新事件（2027 Q1 電價）",
+    "重開編輯器看 kITO03ilaSs 的音樂波形"
+   ],
+   "fix": "只圈一座島那支 21 小時 274 次，前兩支（16 省地圖 28、賠償 10）都低：一個地方、一件怪事比全國地圖好懂；這支照這個方向（一座城、一隻動物）。上傳時發現影片語言是空的，已補成英文"
   }
  ],
  "seo_edits": [
